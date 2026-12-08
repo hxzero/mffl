@@ -1,9 +1,9 @@
-/* MFFL Week 13 DERIVED player pool extension — producers only (Option 2).
-   Source: ESPN rosters / game summaries, computed 2026-12-01 by
-   pool-roll-week13 build-pool-extended-week13.mjs per pool-extension-investigation.md.
-   These players are NOT in FanDuel's Week 13 Sunday-main contest pool:
-   they are the producers (Weeks 1-12 stat lines) of the 6 teams in the
-   3 non-main-slate games (KC@LAR, HOU@PIT, DAL@SEA), plus the
+/* MFFL Week 14 DERIVED player pool extension — producers only (Option 2).
+   Source: ESPN rosters / game summaries, computed 2026-12-08 by
+   pool-roll-week14 build-pool-extended-week14.mjs per pool-extension-investigation.md.
+   These players are NOT in FanDuel's Week 14 Sunday-main contest pool:
+   they are the producers (Weeks 1-13 stat lines) of the 6 teams in the
+   3 non-main-slate games (MIN@NE, BUF@GB, PIT@JAX), plus the
    6 team defenses. FPPG = ESPN-computed FanDuel points / games appeared.
    Salary = per-position model (floor + slope x FPPG, clamped at the
    positional floor, rounded to $100) — MODELED, not FanDuel-official.
@@ -16,126 +16,113 @@
    file never modifies. Loaded after js/pool.js; app code reads
    window.MFFL_POOL_EXTENDED / window.MFFL_HISTORY_EXTENDED. */
 window.MFFL_POOL_EXTENDED = {
- "week": 13,
+ "week": 14,
  "cap": 60000,
  "source": "espn-derived",
  "games": {
-  "KC@LAR": "2026-12-04T01:15Z",
-  "HOU@PIT": "2026-12-07T01:20Z",
-  "DAL@SEA": "2026-12-08T01:15Z"
+  "MIN@NE": "2026-12-11T01:15Z",
+  "BUF@GB": "2026-12-14T01:20Z",
+  "PIT@JAX": "2026-12-15T01:15Z"
  },
  "players": [
   {
-   "id": "EXT-4430878",
-   "name": "Jaxon Smith-Njigba",
-   "pos": "WR",
-   "team": "SEA",
-   "opp": "DAL",
-   "game": "DAL@SEA",
-   "salary": 9400,
-   "fppg": 24.9,
-   "inj": "",
-   "derived": true,
-   "priceTier": "flagged"
-  },
-  {
-   "id": "EXT-4567048",
-   "name": "Kenneth Walker III",
+   "id": "EXT-4379399",
+   "name": "James Cook III",
    "pos": "RB",
-   "team": "KC",
-   "opp": "LAR",
-   "game": "KC@LAR",
-   "salary": 9000,
-   "fppg": 24.8,
+   "team": "BUF",
+   "opp": "GB",
+   "game": "BUF@GB",
+   "salary": 7900,
+   "fppg": 19.2,
    "inj": "",
    "derived": true,
    "priceTier": "flagged"
   },
   {
-   "id": "EXT-4241389",
-   "name": "CeeDee Lamb",
-   "pos": "WR",
-   "team": "DAL",
-   "opp": "SEA",
-   "game": "DAL@SEA",
-   "salary": 8400,
-   "fppg": 20.3,
-   "inj": "",
-   "derived": true,
-   "priceTier": "flagged"
-  },
-  {
-   "id": "EXT-2577417",
-   "name": "Dak Prescott",
+   "id": "EXT-3918298",
+   "name": "Josh Allen",
    "pos": "QB",
-   "team": "DAL",
-   "opp": "SEA",
-   "game": "DAL@SEA",
+   "team": "BUF",
+   "opp": "GB",
+   "game": "BUF@GB",
    "salary": 7800,
-   "fppg": 23.8,
-   "inj": "",
-   "derived": true,
-   "priceTier": "flagged"
-  },
-  {
-   "id": "EXT-4432577",
-   "name": "C.J. Stroud",
-   "pos": "QB",
-   "team": "HOU",
-   "opp": "PIT",
-   "game": "HOU@PIT",
-   "salary": 7700,
-   "fppg": 22.6,
+   "fppg": 23.4,
    "inj": "",
    "derived": true,
    "priceTier": "model"
   },
   {
-   "id": "EXT-4361579",
-   "name": "Javonte Williams",
-   "pos": "RB",
-   "team": "DAL",
-   "opp": "SEA",
-   "game": "DAL@SEA",
+   "id": "EXT-4248528",
+   "name": "Christian Watson",
+   "pos": "WR",
+   "team": "GB",
+   "opp": "BUF",
+   "game": "BUF@GB",
    "salary": 7700,
-   "fppg": 18.2,
+   "fppg": 17.1,
    "inj": "",
    "derived": true,
    "priceTier": "flagged"
   },
   {
-   "id": "EXT-3139477",
-   "name": "Patrick Mahomes",
+   "id": "EXT-4036378",
+   "name": "Jordan Love",
    "pos": "QB",
-   "team": "KC",
-   "opp": "LAR",
-   "game": "KC@LAR",
+   "team": "GB",
+   "opp": "BUF",
+   "game": "BUF@GB",
    "salary": 7600,
-   "fppg": 20.5,
+   "fppg": 21.1,
    "inj": "",
    "derived": true,
    "priceTier": "model"
   },
   {
-   "id": "EXT-12483",
-   "name": "Matthew Stafford",
+   "id": "EXT-4431452",
+   "name": "Drake Maye",
    "pos": "QB",
-   "team": "LAR",
-   "opp": "KC",
-   "game": "KC@LAR",
-   "salary": 7300,
-   "fppg": 17.2,
+   "team": "NE",
+   "opp": "MIN",
+   "game": "MIN@NE",
+   "salary": 7500,
+   "fppg": 19.9,
+   "inj": "O",
+   "derived": true,
+   "priceTier": "flagged"
+  },
+  {
+   "id": "EXT-4360310",
+   "name": "Trevor Lawrence",
+   "pos": "QB",
+   "team": "JAX",
+   "opp": "PIT",
+   "game": "PIT@JAX",
+   "salary": 7500,
+   "fppg": 19.6,
    "inj": "",
    "derived": true,
    "priceTier": "model"
+  },
+  {
+   "id": "EXT-4701936",
+   "name": "Matthew Golden",
+   "pos": "WR",
+   "team": "GB",
+   "opp": "BUF",
+   "game": "BUF@GB",
+   "salary": 7400,
+   "fppg": 15.7,
+   "inj": "",
+   "derived": true,
+   "priceTier": "flagged"
   },
   {
    "id": "EXT-8439",
    "name": "Aaron Rodgers",
    "pos": "QB",
    "team": "PIT",
-   "opp": "HOU",
-   "game": "HOU@PIT",
+   "opp": "JAX",
+   "game": "PIT@JAX",
    "salary": 7200,
    "fppg": 15.5,
    "inj": "",
@@ -143,220 +130,285 @@ window.MFFL_POOL_EXTENDED = {
    "priceTier": "model"
   },
   {
-   "id": "EXT-3924327",
-   "name": "Drew Lock",
-   "pos": "QB",
-   "team": "SEA",
-   "opp": "DAL",
-   "game": "DAL@SEA",
-   "salary": 7200,
-   "fppg": 15.6,
-   "inj": "",
-   "derived": true,
-   "priceTier": "model"
-  },
-  {
-   "id": "EXT-4426354",
-   "name": "George Pickens",
+   "id": "EXT-4432620",
+   "name": "Parker Washington",
    "pos": "WR",
-   "team": "DAL",
-   "opp": "SEA",
-   "game": "DAL@SEA",
-   "salary": 7200,
-   "fppg": 14.7,
-   "inj": "",
-   "derived": true,
-   "priceTier": "flagged"
-  },
-  {
-   "id": "EXT-3912547",
-   "name": "Sam Darnold",
-   "pos": "QB",
-   "team": "SEA",
-   "opp": "DAL",
-   "game": "DAL@SEA",
-   "salary": 7200,
-   "fppg": 15.2,
-   "inj": "",
-   "derived": true,
-   "priceTier": "model"
-  },
-  {
-   "id": "EXT-4258173",
-   "name": "Nico Collins",
-   "pos": "WR",
-   "team": "HOU",
+   "team": "JAX",
    "opp": "PIT",
-   "game": "HOU@PIT",
+   "game": "PIT@JAX",
    "salary": 7100,
-   "fppg": 14.4,
+   "fppg": 14.3,
+   "inj": "Q",
+   "derived": true,
+   "priceTier": "flagged"
+  },
+  {
+   "id": "EXT-4882093",
+   "name": "Bhayshul Tuten",
+   "pos": "RB",
+   "team": "JAX",
+   "opp": "PIT",
+   "game": "PIT@JAX",
+   "salary": 7000,
+   "fppg": 14.8,
+   "inj": "Q",
+   "derived": true,
+   "priceTier": "model"
+  },
+  {
+   "id": "EXT-4262921",
+   "name": "Justin Jefferson",
+   "pos": "WR",
+   "team": "MIN",
+   "opp": "NE",
+   "game": "MIN@NE",
+   "salary": 7000,
+   "fppg": 13.7,
    "inj": "",
    "derived": true,
    "priceTier": "flagged"
+  },
+  {
+   "id": "EXT-3917315",
+   "name": "Kyler Murray",
+   "pos": "QB",
+   "team": "MIN",
+   "opp": "NE",
+   "game": "MIN@NE",
+   "salary": 7000,
+   "fppg": 12.8,
+   "inj": "",
+   "derived": true,
+   "priceTier": "model"
   },
   {
    "id": "EXT-4569987",
    "name": "Jaylen Warren",
    "pos": "RB",
    "team": "PIT",
-   "opp": "HOU",
-   "game": "HOU@PIT",
-   "salary": 6900,
-   "fppg": 14.2,
+   "opp": "JAX",
+   "game": "PIT@JAX",
+   "salary": 6800,
+   "fppg": 13.8,
    "inj": "",
    "derived": true,
-   "priceTier": "flagged"
+   "priceTier": "model"
   },
   {
-   "id": "EXT-4430737",
-   "name": "Kyren Williams",
+   "id": "EXT-4569173",
+   "name": "Rhamondre Stevenson",
    "pos": "RB",
-   "team": "LAR",
-   "opp": "KC",
-   "game": "KC@LAR",
-   "salary": 6900,
-   "fppg": 14.5,
-   "inj": "Q",
-   "derived": true,
-   "priceTier": "flagged"
-  },
-  {
-   "id": "EXT-4429096",
-   "name": "Blake Corum",
-   "pos": "RB",
-   "team": "LAR",
-   "opp": "KC",
-   "game": "KC@LAR",
-   "salary": 6600,
-   "fppg": 13,
+   "team": "NE",
+   "opp": "MIN",
+   "game": "MIN@NE",
+   "salary": 6700,
+   "fppg": 13.2,
    "inj": "",
    "derived": true,
-   "priceTier": "flagged"
+   "priceTier": "model"
   },
   {
-   "id": "EXT-4832955",
-   "name": "Emmett Johnson",
-   "pos": "RB",
-   "team": "KC",
-   "opp": "LAR",
-   "game": "KC@LAR",
+   "id": "EXT-4240391",
+   "name": "Tommy DeVito",
+   "pos": "QB",
+   "team": "NE",
+   "opp": "MIN",
+   "game": "MIN@NE",
+   "salary": 6700,
+   "fppg": 9.6,
+   "inj": "",
+   "derived": true,
+   "priceTier": "model"
+  },
+  {
+   "id": "EXT-2573079",
+   "name": "Carson Wentz",
+   "pos": "QB",
+   "team": "MIN",
+   "opp": "NE",
+   "game": "MIN@NE",
    "salary": 6500,
-   "fppg": 12.3,
+   "fppg": 6.5,
    "inj": "",
    "derived": true,
-   "priceTier": "flagged"
+   "priceTier": "model"
   },
   {
-   "id": "EXT-4429939",
-   "name": "Jawhar Jordan",
+   "id": "EXT-4047365",
+   "name": "Josh Jacobs",
    "pos": "RB",
-   "team": "HOU",
-   "opp": "PIT",
-   "game": "HOU@PIT",
-   "salary": 6300,
-   "fppg": 11.5,
-   "inj": "O",
+   "team": "GB",
+   "opp": "BUF",
+   "game": "BUF@GB",
+   "salary": 6400,
+   "fppg": 11.9,
+   "inj": "",
    "derived": true,
-   "priceTier": "flagged"
+   "priceTier": "model"
+  },
+  {
+   "id": "EXT-14880",
+   "name": "Kirk Cousins",
+   "pos": "QB",
+   "team": "MIN",
+   "opp": "NE",
+   "game": "MIN@NE",
+   "salary": 6400,
+   "fppg": 5.1,
+   "inj": "",
+   "derived": true,
+   "priceTier": "model"
   },
   {
    "id": "EXT-3116407",
    "name": "Mason Rudolph",
    "pos": "QB",
    "team": "PIT",
-   "opp": "HOU",
-   "game": "HOU@PIT",
-   "salary": 6200,
-   "fppg": 2.2,
+   "opp": "JAX",
+   "game": "PIT@JAX",
+   "salary": 6300,
+   "fppg": 4.2,
    "inj": "",
    "derived": true,
    "priceTier": "model"
   },
   {
-   "id": "EXT-4242546",
-   "name": "Davis Mills",
+   "id": "EXT-3042519",
+   "name": "Aaron Jones Sr.",
+   "pos": "RB",
+   "team": "MIN",
+   "opp": "NE",
+   "game": "MIN@NE",
+   "salary": 6200,
+   "fppg": 11,
+   "inj": "",
+   "derived": true,
+   "priceTier": "model"
+  },
+  {
+   "id": "EXT-4573398",
+   "name": "Max Brosmer",
    "pos": "QB",
-   "team": "HOU",
-   "opp": "PIT",
-   "game": "HOU@PIT",
-   "salary": 6000,
-   "fppg": 0.1,
+   "team": "MIN",
+   "opp": "NE",
+   "game": "MIN@NE",
+   "salary": 6200,
+   "fppg": 2.3,
    "inj": "",
    "derived": true,
    "priceTier": "flagged"
   },
   {
-   "id": "EXT-4362887",
-   "name": "Justin Fields",
+   "id": "EXT-3915416",
+   "name": "DJ Moore",
+   "pos": "WR",
+   "team": "BUF",
+   "opp": "GB",
+   "game": "BUF@GB",
+   "salary": 6100,
+   "fppg": 9.8,
+   "inj": "",
+   "derived": true,
+   "priceTier": "model"
+  },
+  {
+   "id": "EXT-4431465",
+   "name": "Behren Morton",
    "pos": "QB",
-   "team": "KC",
-   "opp": "LAR",
-   "game": "KC@LAR",
+   "team": "NE",
+   "opp": "MIN",
+   "game": "MIN@NE",
    "salary": 6000,
-   "fppg": -0.6,
+   "fppg": -0.3,
+   "inj": "",
+   "derived": true,
+   "priceTier": "flagged"
+  },
+  {
+   "id": "EXT-3115293",
+   "name": "Kyle Allen",
+   "pos": "QB",
+   "team": "BUF",
+   "opp": "GB",
+   "game": "BUF@GB",
+   "salary": 6000,
+   "fppg": -0.2,
    "inj": "",
    "derived": true,
    "priceTier": "floor"
   },
   {
-   "id": "EXT-4259553",
-   "name": "Stetson Bennett IV",
+   "id": "EXT-3059989",
+   "name": "Nick Mullens",
    "pos": "QB",
-   "team": "LAR",
-   "opp": "KC",
-   "game": "KC@LAR",
+   "team": "JAX",
+   "opp": "PIT",
+   "game": "PIT@JAX",
    "salary": 6000,
-   "fppg": 0.7,
+   "fppg": -0.3,
    "inj": "",
    "derived": true,
    "priceTier": "flagged"
   },
   {
-   "id": "EXT-4035538",
-   "name": "David Montgomery",
-   "pos": "RB",
-   "team": "HOU",
+   "id": "EXT-4889929",
+   "name": "Quinn Ewers",
+   "pos": "QB",
+   "team": "JAX",
    "opp": "PIT",
-   "game": "HOU@PIT",
-   "salary": 5900,
-   "fppg": 9.3,
+   "game": "PIT@JAX",
+   "salary": 6000,
+   "fppg": 0.2,
    "inj": "",
    "derived": true,
-   "priceTier": "model"
+   "priceTier": "flagged"
   },
   {
-   "id": "EXT-4887558",
-   "name": "Emanuel Wilson",
-   "pos": "RB",
-   "team": "SEA",
-   "opp": "DAL",
-   "game": "DAL@SEA",
-   "salary": 5900,
-   "fppg": 9.4,
+   "id": "EXT-14163",
+   "name": "Tyrod Taylor",
+   "pos": "QB",
+   "team": "GB",
+   "opp": "BUF",
+   "game": "BUF@GB",
+   "salary": 6000,
+   "fppg": 0,
    "inj": "",
    "derived": true,
-   "priceTier": "model"
+   "priceTier": "floor"
   },
   {
-   "id": "EXT-4366031",
-   "name": "Tank Dell",
+   "id": "EXT-4373678",
+   "name": "Khalil Shakir",
    "pos": "WR",
-   "team": "HOU",
-   "opp": "PIT",
-   "game": "HOU@PIT",
+   "team": "BUF",
+   "opp": "GB",
+   "game": "BUF@GB",
    "salary": 5900,
-   "fppg": 8.5,
-   "inj": "O",
+   "fppg": 8.8,
+   "inj": "",
    "derived": true,
-   "priceTier": "flagged"
+   "priceTier": "model"
+  },
+  {
+   "id": "EXT-4427095",
+   "name": "DeMario Douglas",
+   "pos": "WR",
+   "team": "NE",
+   "opp": "MIN",
+   "game": "MIN@NE",
+   "salary": 5800,
+   "fppg": 8.2,
+   "inj": "Q",
+   "derived": true,
+   "priceTier": "model"
   },
   {
    "id": "EXT-4047650",
    "name": "DK Metcalf",
    "pos": "WR",
    "team": "PIT",
-   "opp": "HOU",
-   "game": "HOU@PIT",
+   "opp": "JAX",
+   "game": "PIT@JAX",
    "salary": 5800,
    "fppg": 8.2,
    "inj": "",
@@ -364,14 +416,53 @@ window.MFFL_POOL_EXTENDED = {
    "priceTier": "model"
   },
   {
-   "id": "EXT-4428331",
-   "name": "Rashee Rice",
+   "id": "EXT-3916433",
+   "name": "Jakobi Meyers",
    "pos": "WR",
-   "team": "KC",
-   "opp": "LAR",
-   "game": "KC@LAR",
+   "team": "JAX",
+   "opp": "PIT",
+   "game": "PIT@JAX",
    "salary": 5800,
-   "fppg": 8.4,
+   "fppg": 8.3,
+   "inj": "",
+   "derived": true,
+   "priceTier": "model"
+  },
+  {
+   "id": "EXT-2991662",
+   "name": "Mack Hollins",
+   "pos": "WR",
+   "team": "NE",
+   "opp": "MIN",
+   "game": "MIN@NE",
+   "salary": 5800,
+   "fppg": 8,
+   "inj": "",
+   "derived": true,
+   "priceTier": "model"
+  },
+  {
+   "id": "EXT-4361432",
+   "name": "Romeo Doubs",
+   "pos": "WR",
+   "team": "NE",
+   "opp": "MIN",
+   "game": "MIN@NE",
+   "salary": 5700,
+   "fppg": 7.8,
+   "inj": "",
+   "derived": true,
+   "priceTier": "model"
+  },
+  {
+   "id": "EXT-4360569",
+   "name": "Jordan Mason",
+   "pos": "RB",
+   "team": "MIN",
+   "opp": "NE",
+   "game": "MIN@NE",
+   "salary": 5600,
+   "fppg": 7.6,
    "inj": "",
    "derived": true,
    "priceTier": "model"
@@ -381,63 +472,24 @@ window.MFFL_POOL_EXTENDED = {
    "name": "Max Hurleman",
    "pos": "WR",
    "team": "PIT",
-   "opp": "HOU",
-   "game": "HOU@PIT",
-   "salary": 5700,
-   "fppg": 7.6,
-   "inj": "",
-   "derived": true,
-   "priceTier": "flagged"
-  },
-  {
-   "id": "EXT-5083754",
-   "name": "Ryan Flournoy",
-   "pos": "WR",
-   "team": "DAL",
-   "opp": "SEA",
-   "game": "DAL@SEA",
+   "opp": "JAX",
+   "game": "PIT@JAX",
    "salary": 5600,
-   "fppg": 7.1,
+   "fppg": 7.2,
    "inj": "",
    "derived": true,
    "priceTier": "model"
   },
   {
-   "id": "EXT-4429059",
-   "name": "Woody Marks",
+   "id": "EXT-4362619",
+   "name": "Chris Rodriguez Jr.",
    "pos": "RB",
-   "team": "HOU",
+   "team": "JAX",
    "opp": "PIT",
-   "game": "HOU@PIT",
-   "salary": 5600,
-   "fppg": 7.7,
+   "game": "PIT@JAX",
+   "salary": 5400,
+   "fppg": 6.8,
    "inj": "",
-   "derived": true,
-   "priceTier": "model"
-  },
-  {
-   "id": "EXT-4426385",
-   "name": "Zach Charbonnet",
-   "pos": "RB",
-   "team": "SEA",
-   "opp": "DAL",
-   "game": "DAL@SEA",
-   "salary": 5600,
-   "fppg": 7.9,
-   "inj": "",
-   "derived": true,
-   "priceTier": "model"
-  },
-  {
-   "id": "EXT-4429022",
-   "name": "Kayshon Boutte",
-   "pos": "WR",
-   "team": "HOU",
-   "opp": "PIT",
-   "game": "HOU@PIT",
-   "salary": 5500,
-   "fppg": 6.7,
-   "inj": "Q",
    "derived": true,
    "priceTier": "model"
   },
@@ -446,62 +498,62 @@ window.MFFL_POOL_EXTENDED = {
    "name": "Roman Wilson",
    "pos": "WR",
    "team": "PIT",
-   "opp": "HOU",
-   "game": "HOU@PIT",
-   "salary": 5500,
-   "fppg": 6.8,
+   "opp": "JAX",
+   "game": "PIT@JAX",
+   "salary": 5400,
+   "fppg": 6.4,
    "inj": "",
    "derived": true,
    "priceTier": "model"
   },
   {
-   "id": "EXT-15847",
-   "name": "Travis Kelce",
+   "id": "EXT-4429205",
+   "name": "Jordan Addison",
+   "pos": "WR",
+   "team": "MIN",
+   "opp": "NE",
+   "game": "MIN@NE",
+   "salary": 5300,
+   "fppg": 6.1,
+   "inj": "Q",
+   "derived": true,
+   "priceTier": "model"
+  },
+  {
+   "id": "EXT-4635008",
+   "name": "Keon Coleman",
+   "pos": "WR",
+   "team": "BUF",
+   "opp": "GB",
+   "game": "BUF@GB",
+   "salary": 5300,
+   "fppg": 6.1,
+   "inj": "",
+   "derived": true,
+   "priceTier": "model"
+  },
+  {
+   "id": "EXT-4036133",
+   "name": "T.J. Hockenson",
    "pos": "TE",
-   "team": "KC",
-   "opp": "LAR",
-   "game": "KC@LAR",
-   "salary": 5500,
-   "fppg": 11,
+   "team": "MIN",
+   "opp": "NE",
+   "game": "MIN@NE",
+   "salary": 5300,
+   "fppg": 9.5,
    "inj": "",
    "derived": true,
    "priceTier": "model"
   },
   {
-   "id": "EXT-2977187",
-   "name": "Cooper Kupp",
-   "pos": "WR",
-   "team": "SEA",
-   "opp": "DAL",
-   "game": "DAL@SEA",
-   "salary": 5400,
-   "fppg": 6.2,
-   "inj": "",
-   "derived": true,
-   "priceTier": "model"
-  },
-  {
-   "id": "EXT-4038815",
-   "name": "Rico Dowdle",
-   "pos": "RB",
-   "team": "PIT",
-   "opp": "HOU",
-   "game": "HOU@PIT",
-   "salary": 5400,
-   "fppg": 6.7,
-   "inj": "",
-   "derived": true,
-   "priceTier": "model"
-  },
-  {
-   "id": "EXT-4686422",
-   "name": "Xavier Hutchinson",
-   "pos": "WR",
-   "team": "HOU",
-   "opp": "PIT",
-   "game": "HOU@PIT",
-   "salary": 5400,
-   "fppg": 6.5,
+   "id": "EXT-4385690",
+   "name": "Dalton Kincaid",
+   "pos": "TE",
+   "team": "BUF",
+   "opp": "GB",
+   "game": "BUF@GB",
+   "salary": 5200,
+   "fppg": 8.6,
    "inj": "",
    "derived": true,
    "priceTier": "model"
@@ -511,36 +563,49 @@ window.MFFL_POOL_EXTENDED = {
    "name": "Germie Bernard",
    "pos": "WR",
    "team": "PIT",
-   "opp": "HOU",
-   "game": "HOU@PIT",
-   "salary": 5300,
-   "fppg": 5.9,
+   "opp": "JAX",
+   "game": "PIT@JAX",
+   "salary": 5200,
+   "fppg": 5.5,
    "inj": "",
    "derived": true,
    "priceTier": "model"
   },
   {
-   "id": "EXT-4685512",
-   "name": "Jadarian Price",
+   "id": "EXT-4038815",
+   "name": "Rico Dowdle",
    "pos": "RB",
-   "team": "SEA",
-   "opp": "DAL",
-   "game": "DAL@SEA",
+   "team": "PIT",
+   "opp": "JAX",
+   "game": "PIT@JAX",
    "salary": 5200,
-   "fppg": 5.9,
+   "fppg": 6,
+   "inj": "Q",
+   "derived": true,
+   "priceTier": "model"
+  },
+  {
+   "id": "EXT-4879194",
+   "name": "Josh Cameron",
+   "pos": "WR",
+   "team": "JAX",
+   "opp": "PIT",
+   "game": "PIT@JAX",
+   "salary": 5100,
+   "fppg": 5,
    "inj": "",
    "derived": true,
    "priceTier": "model"
   },
   {
-   "id": "EXT-4683062",
-   "name": "Xavier Worthy",
-   "pos": "WR",
-   "team": "KC",
-   "opp": "LAR",
-   "game": "KC@LAR",
-   "salary": 5200,
-   "fppg": 5.6,
+   "id": "EXT-4429023",
+   "name": "MarShawn Lloyd",
+   "pos": "RB",
+   "team": "GB",
+   "opp": "BUF",
+   "game": "BUF@GB",
+   "salary": 5100,
+   "fppg": 5.3,
    "inj": "",
    "derived": true,
    "priceTier": "model"
@@ -550,75 +615,114 @@ window.MFFL_POOL_EXTENDED = {
    "name": "Pat Freiermuth",
    "pos": "TE",
    "team": "PIT",
-   "opp": "HOU",
-   "game": "HOU@PIT",
+   "opp": "JAX",
+   "game": "PIT@JAX",
    "salary": 5100,
-   "fppg": 7.6,
+   "fppg": 7.9,
    "inj": "",
    "derived": true,
    "priceTier": "model"
   },
   {
-   "id": "EXT-3117256",
-   "name": "Dalton Schultz",
+   "id": "EXT-4431487",
+   "name": "Savion Williams",
+   "pos": "WR",
+   "team": "GB",
+   "opp": "BUF",
+   "game": "BUF@GB",
+   "salary": 5100,
+   "fppg": 5.1,
+   "inj": "",
+   "derived": true,
+   "priceTier": "model"
+  },
+  {
+   "id": "EXT-4430539",
+   "name": "Brenton Strange",
    "pos": "TE",
-   "team": "HOU",
+   "team": "JAX",
    "opp": "PIT",
-   "game": "HOU@PIT",
+   "game": "PIT@JAX",
    "salary": 5000,
    "fppg": 6.9,
+   "inj": "Q",
+   "derived": true,
+   "priceTier": "model"
+  },
+  {
+   "id": "EXT-3046439",
+   "name": "Hunter Henry",
+   "pos": "TE",
+   "team": "NE",
+   "opp": "MIN",
+   "game": "MIN@NE",
+   "salary": 5000,
+   "fppg": 7,
    "inj": "",
    "derived": true,
    "priceTier": "model"
   },
   {
-   "id": "EXT-4710855",
-   "name": "Konata Mumpfield",
-   "pos": "WR",
-   "team": "LAR",
-   "opp": "KC",
-   "game": "KC@LAR",
+   "id": "EXT-4572680",
+   "name": "Tucker Kraft",
+   "pos": "TE",
+   "team": "GB",
+   "opp": "BUF",
+   "game": "BUF@GB",
    "salary": 4900,
-   "fppg": 4.2,
+   "fppg": 6.6,
    "inj": "",
    "derived": true,
    "priceTier": "model"
   },
   {
-   "id": "EXT-4032473",
-   "name": "Rashid Shaheed",
-   "pos": "WR",
-   "team": "SEA",
-   "opp": "DAL",
-   "game": "DAL@SEA",
+   "id": "EXT-3915411",
+   "name": "Ty Johnson",
+   "pos": "RB",
+   "team": "BUF",
+   "opp": "GB",
+   "game": "BUF@GB",
    "salary": 4900,
-   "fppg": 3.9,
+   "fppg": 4.5,
    "inj": "",
    "derived": true,
    "priceTier": "model"
   },
   {
-   "id": "EXT-3676833",
-   "name": "KaVontae Turpin",
+   "id": "EXT-4432773",
+   "name": "Brian Thomas Jr.",
    "pos": "WR",
-   "team": "DAL",
-   "opp": "SEA",
-   "game": "DAL@SEA",
-   "salary": 4800,
-   "fppg": 3.8,
-   "inj": "",
-   "derived": true,
-   "priceTier": "model"
-  },
-  {
-   "id": "EXT-4432708",
-   "name": "Marvin Harrison Jr.",
-   "pos": "WR",
-   "team": "HOU",
+   "team": "JAX",
    "opp": "PIT",
-   "game": "HOU@PIT",
+   "game": "PIT@JAX",
+   "salary": 4800,
+   "fppg": 3.6,
+   "inj": "",
+   "derived": true,
+   "priceTier": "model"
+  },
+  {
+   "id": "EXT-4695193",
+   "name": "Efton Chism III",
+   "pos": "WR",
+   "team": "NE",
+   "opp": "MIN",
+   "game": "MIN@NE",
    "salary": 4800,
    "fppg": 3.7,
+   "inj": "",
+   "derived": true,
+   "priceTier": "model"
+  },
+  {
+   "id": "EXT-4831959",
+   "name": "Eli Raridon",
+   "pos": "TE",
+   "team": "NE",
+   "opp": "MIN",
+   "game": "MIN@NE",
+   "salary": 4800,
+   "fppg": 5.9,
    "inj": "",
    "derived": true,
    "priceTier": "model"
@@ -628,23 +732,23 @@ window.MFFL_POOL_EXTENDED = {
    "name": "Michael Pittman Jr.",
    "pos": "WR",
    "team": "PIT",
-   "opp": "HOU",
-   "game": "HOU@PIT",
+   "opp": "JAX",
+   "game": "PIT@JAX",
    "salary": 4800,
-   "fppg": 3.4,
+   "fppg": 3.5,
    "inj": "",
    "derived": true,
    "priceTier": "model"
   },
   {
-   "id": "EXT-4576297",
-   "name": "AJ Barner",
-   "pos": "TE",
-   "team": "SEA",
-   "opp": "DAL",
-   "game": "DAL@SEA",
+   "id": "EXT-4431431",
+   "name": "Corey Kiner",
+   "pos": "RB",
+   "team": "NE",
+   "opp": "MIN",
+   "game": "MIN@NE",
    "salary": 4700,
-   "fppg": 5.3,
+   "fppg": 3.2,
    "inj": "",
    "derived": true,
    "priceTier": "model"
@@ -654,112 +758,86 @@ window.MFFL_POOL_EXTENDED = {
    "name": "Darnell Washington",
    "pos": "TE",
    "team": "PIT",
-   "opp": "HOU",
-   "game": "HOU@PIT",
+   "opp": "JAX",
+   "game": "PIT@JAX",
    "salary": 4700,
-   "fppg": 5.2,
+   "fppg": 5.3,
    "inj": "",
    "derived": true,
    "priceTier": "model"
   },
   {
-   "id": "EXT-4242355",
-   "name": "Jake Ferguson",
-   "pos": "TE",
-   "team": "DAL",
-   "opp": "SEA",
-   "game": "DAL@SEA",
+   "id": "EXT-4819231",
+   "name": "Kaleb Johnson",
+   "pos": "RB",
+   "team": "GB",
+   "opp": "BUF",
+   "game": "BUF@GB",
    "salary": 4700,
-   "fppg": 5,
-   "inj": "Q",
+   "fppg": 3.2,
+   "inj": "",
    "derived": true,
    "priceTier": "model"
   },
   {
-   "id": "EXT-4372519",
-   "name": "Jashaun Corbin",
+   "id": "EXT-4249836",
+   "name": "Pierre Strong Jr.",
    "pos": "RB",
-   "team": "DAL",
-   "opp": "SEA",
-   "game": "DAL@SEA",
+   "team": "GB",
+   "opp": "BUF",
+   "game": "BUF@GB",
    "salary": 4700,
-   "fppg": 3.2,
+   "fppg": 3.4,
+   "inj": "",
+   "derived": true,
+   "priceTier": "model"
+  },
+  {
+   "id": "EXT-3149687",
+   "name": "Chris Brooks",
+   "pos": "RB",
+   "team": "GB",
+   "opp": "BUF",
+   "game": "BUF@GB",
+   "salary": 4600,
+   "fppg": 2.9,
+   "inj": "",
+   "derived": true,
+   "priceTier": "model"
+  },
+  {
+   "id": "EXT-4613202",
+   "name": "Kyle Williams",
+   "pos": "WR",
+   "team": "NE",
+   "opp": "MIN",
+   "game": "MIN@NE",
+   "salary": 4600,
+   "fppg": 2.9,
+   "inj": "",
+   "derived": true,
+   "priceTier": "model"
+  },
+  {
+   "id": "EXT-DEF-MIN",
+   "name": "Minnesota Vikings",
+   "pos": "D",
+   "team": "MIN",
+   "opp": "NE",
+   "game": "MIN@NE",
+   "salary": 4600,
+   "fppg": 10.5,
    "inj": "",
    "derived": true,
    "priceTier": "flagged"
   },
   {
-   "id": "EXT-2573401",
-   "name": "Tyler Higbee",
-   "pos": "TE",
-   "team": "LAR",
-   "opp": "KC",
-   "game": "KC@LAR",
-   "salary": 4700,
-   "fppg": 5.1,
-   "inj": "Q",
-   "derived": true,
-   "priceTier": "model"
-  },
-  {
-   "id": "EXT-4912218",
-   "name": "Cyrus Allen",
-   "pos": "WR",
-   "team": "KC",
-   "opp": "LAR",
-   "game": "KC@LAR",
-   "salary": 4600,
-   "fppg": 2.5,
-   "inj": "",
-   "derived": true,
-   "priceTier": "model"
-  },
-  {
-   "id": "EXT-4597703",
-   "name": "Tory Horton",
-   "pos": "WR",
-   "team": "SEA",
-   "opp": "DAL",
-   "game": "DAL@SEA",
-   "salary": 4600,
-   "fppg": 2.5,
-   "inj": "",
-   "derived": true,
-   "priceTier": "model"
-  },
-  {
-   "id": "EXT-4386544",
-   "name": "Xavier Smith",
-   "pos": "WR",
-   "team": "LAR",
-   "opp": "KC",
-   "game": "KC@LAR",
-   "salary": 4600,
-   "fppg": 2.6,
-   "inj": "",
-   "derived": true,
-   "priceTier": "model"
-  },
-  {
-   "id": "EXT-4242557",
-   "name": "Colby Parkinson",
-   "pos": "TE",
-   "team": "LAR",
-   "opp": "KC",
-   "game": "KC@LAR",
-   "salary": 4500,
-   "fppg": 3.3,
-   "inj": "",
-   "derived": true,
-   "priceTier": "model"
-  },
-  {
-   "id": "EXT-4688813",
-   "name": "Josh Downs",
-   "pos": "WR",
-   "team": "KC",
-   "opp": "LAR",
-   "game": "KC@LAR",
+   "id": "EXT-2576336",
+   "name": "Ameer Abdullah",
+   "pos": "RB",
+   "team": "JAX",
+   "opp": "PIT",
+   "game": "PIT@JAX",
    "salary": 4500,
    "fppg": 2.1,
    "inj": "",
@@ -767,14 +845,79 @@ window.MFFL_POOL_EXTENDED = {
    "priceTier": "model"
   },
   {
-   "id": "EXT-4240472",
-   "name": "Noah Gray",
-   "pos": "TE",
-   "team": "KC",
-   "opp": "LAR",
-   "game": "KC@LAR",
+   "id": "EXT-4430656",
+   "name": "Myles Price",
+   "pos": "WR",
+   "team": "MIN",
+   "opp": "NE",
+   "game": "MIN@NE",
    "salary": 4500,
-   "fppg": 3.7,
+   "fppg": 2,
+   "inj": "Q",
+   "derived": true,
+   "priceTier": "model"
+  },
+  {
+   "id": "EXT-4565185",
+   "name": "Tai Felton",
+   "pos": "WR",
+   "team": "MIN",
+   "opp": "NE",
+   "game": "MIN@NE",
+   "salary": 4500,
+   "fppg": 2.1,
+   "inj": "",
+   "derived": true,
+   "priceTier": "model"
+  },
+  {
+   "id": "EXT-4685415",
+   "name": "Travis Hunter",
+   "pos": "WR",
+   "team": "JAX",
+   "opp": "PIT",
+   "game": "PIT@JAX",
+   "salary": 4500,
+   "fppg": 2.1,
+   "inj": "",
+   "derived": true,
+   "priceTier": "model"
+  },
+  {
+   "id": "EXT-3886598",
+   "name": "Jauan Jennings",
+   "pos": "WR",
+   "team": "MIN",
+   "opp": "NE",
+   "game": "MIN@NE",
+   "salary": 4400,
+   "fppg": 1.7,
+   "inj": "",
+   "derived": true,
+   "priceTier": "model"
+  },
+  {
+   "id": "EXT-4698253",
+   "name": "Lan Larison",
+   "pos": "RB",
+   "team": "NE",
+   "opp": "MIN",
+   "game": "MIN@NE",
+   "salary": 4400,
+   "fppg": 2,
+   "inj": "",
+   "derived": true,
+   "priceTier": "model"
+  },
+  {
+   "id": "EXT-4686248",
+   "name": "Nate Boerkircher",
+   "pos": "TE",
+   "team": "JAX",
+   "opp": "PIT",
+   "game": "PIT@JAX",
+   "salary": 4400,
+   "fppg": 2.9,
    "inj": "",
    "derived": true,
    "priceTier": "model"
@@ -784,102 +927,24 @@ window.MFFL_POOL_EXTENDED = {
    "name": "Pittsburgh Steelers",
    "pos": "D",
    "team": "PIT",
-   "opp": "HOU",
-   "game": "HOU@PIT",
-   "salary": 4500,
-   "fppg": 9.6,
+   "opp": "JAX",
+   "game": "PIT@JAX",
+   "salary": 4400,
+   "fppg": 9.4,
    "inj": "",
    "derived": true,
    "priceTier": "flagged"
   },
   {
-   "id": "EXT-4243003",
-   "name": "Ronnie Rivers",
-   "pos": "RB",
-   "team": "LAR",
-   "opp": "KC",
-   "game": "KC@LAR",
-   "salary": 4500,
-   "fppg": 2.2,
-   "inj": "",
-   "derived": true,
-   "priceTier": "model"
-  },
-  {
-   "id": "EXT-4360797",
-   "name": "Tutu Atwell",
+   "id": "EXT-4259305",
+   "name": "Bo Melton",
    "pos": "WR",
-   "team": "LAR",
-   "opp": "KC",
-   "game": "KC@LAR",
-   "salary": 4500,
-   "fppg": 2.1,
+   "team": "GB",
+   "opp": "BUF",
+   "game": "BUF@GB",
+   "salary": 4300,
+   "fppg": 1.4,
    "inj": "",
-   "derived": true,
-   "priceTier": "model"
-  },
-  {
-   "id": "EXT-5093923",
-   "name": "Andrew Armstrong",
-   "pos": "WR",
-   "team": "KC",
-   "opp": "LAR",
-   "game": "KC@LAR",
-   "salary": 4400,
-   "fppg": 1.9,
-   "inj": "",
-   "derived": true,
-   "priceTier": "model"
-  },
-  {
-   "id": "EXT-4360967",
-   "name": "Brevyn Spann-Ford",
-   "pos": "TE",
-   "team": "DAL",
-   "opp": "SEA",
-   "game": "DAL@SEA",
-   "salary": 4400,
-   "fppg": 2.8,
-   "inj": "",
-   "derived": true,
-   "priceTier": "model"
-  },
-  {
-   "id": "EXT-4362478",
-   "name": "Emari Demercado",
-   "pos": "RB",
-   "team": "HOU",
-   "opp": "PIT",
-   "game": "HOU@PIT",
-   "salary": 4400,
-   "fppg": 1.7,
-   "inj": "",
-   "derived": true,
-   "priceTier": "model"
-  },
-  {
-   "id": "EXT-3843945",
-   "name": "Foster Moreau",
-   "pos": "TE",
-   "team": "HOU",
-   "opp": "PIT",
-   "game": "HOU@PIT",
-   "salary": 4400,
-   "fppg": 2.9,
-   "inj": "",
-   "derived": true,
-   "priceTier": "model"
-  },
-  {
-   "id": "EXT-5082630",
-   "name": "Jalen Royals",
-   "pos": "WR",
-   "team": "KC",
-   "opp": "LAR",
-   "game": "KC@LAR",
-   "salary": 4400,
-   "fppg": 1.6,
-   "inj": "Q",
    "derived": true,
    "priceTier": "model"
   },
@@ -888,8 +953,8 @@ window.MFFL_POOL_EXTENDED = {
    "name": "Brandon Smith",
    "pos": "WR",
    "team": "PIT",
-   "opp": "HOU",
-   "game": "HOU@PIT",
+   "opp": "JAX",
+   "game": "PIT@JAX",
    "salary": 4300,
    "fppg": 1.2,
    "inj": "",
@@ -897,105 +962,118 @@ window.MFFL_POOL_EXTENDED = {
    "priceTier": "model"
   },
   {
-   "id": "EXT-4429202",
-   "name": "Israel Abanikanda",
-   "pos": "RB",
-   "team": "DAL",
-   "opp": "SEA",
-   "game": "DAL@SEA",
-   "salary": 4300,
-   "fppg": 1.5,
-   "inj": "",
-   "derived": true,
-   "priceTier": "flagged"
-  },
-  {
-   "id": "EXT-4430681",
-   "name": "Jared Wayne",
-   "pos": "WR",
-   "team": "HOU",
-   "opp": "PIT",
-   "game": "HOU@PIT",
-   "salary": 4300,
-   "fppg": 1.2,
-   "inj": "",
-   "derived": true,
-   "priceTier": "model"
-  },
-  {
-   "id": "EXT-4695705",
-   "name": "Marlin Klein",
+   "id": "EXT-3930086",
+   "name": "Dawson Knox",
    "pos": "TE",
-   "team": "HOU",
-   "opp": "PIT",
-   "game": "HOU@PIT",
+   "team": "BUF",
+   "opp": "GB",
+   "game": "BUF@GB",
    "salary": 4300,
-   "fppg": 2.3,
+   "fppg": 2.4,
    "inj": "",
    "derived": true,
    "priceTier": "model"
   },
   {
-   "id": "EXT-DEF-SEA",
-   "name": "Seattle Seahawks",
-   "pos": "D",
-   "team": "SEA",
-   "opp": "DAL",
-   "game": "DAL@SEA",
+   "id": "EXT-4635009",
+   "name": "J. Michael Sturdivant",
+   "pos": "WR",
+   "team": "GB",
+   "opp": "BUF",
+   "game": "BUF@GB",
    "salary": 4300,
-   "fppg": 8.1,
+   "fppg": 1.3,
    "inj": "",
    "derived": true,
-   "priceTier": "flagged"
+   "priceTier": "model"
   },
   {
-   "id": "EXT-4426485",
-   "name": "Jonathan Mingo",
+   "id": "EXT-4429501",
+   "name": "Ray Davis",
+   "pos": "RB",
+   "team": "BUF",
+   "opp": "GB",
+   "game": "BUF@GB",
+   "salary": 4300,
+   "fppg": 1.1,
+   "inj": "",
+   "derived": true,
+   "priceTier": "model"
+  },
+  {
+   "id": "EXT-4430191",
+   "name": "Skyy Moore",
    "pos": "WR",
-   "team": "DAL",
-   "opp": "SEA",
-   "game": "DAL@SEA",
+   "team": "GB",
+   "opp": "BUF",
+   "game": "BUF@GB",
+   "salary": 4300,
+   "fppg": 1.2,
+   "inj": "",
+   "derived": true,
+   "priceTier": "model"
+  },
+  {
+   "id": "EXT-4240631",
+   "name": "DeeJay Dallas",
+   "pos": "RB",
+   "team": "MIN",
+   "opp": "NE",
+   "game": "MIN@NE",
+   "salary": 4200,
+   "fppg": 0.9,
+   "inj": "",
+   "derived": true,
+   "priceTier": "model"
+  },
+  {
+   "id": "EXT-4708049",
+   "name": "Gavin Bartholomew",
+   "pos": "TE",
+   "team": "MIN",
+   "opp": "NE",
+   "game": "MIN@NE",
+   "salary": 4200,
+   "fppg": 1.8,
+   "inj": "",
+   "derived": true,
+   "priceTier": "model"
+  },
+  {
+   "id": "EXT-4360637",
+   "name": "Jeshaun Jones",
+   "pos": "WR",
+   "team": "MIN",
+   "opp": "NE",
+   "game": "MIN@NE",
    "salary": 4200,
    "fppg": 0.8,
-   "inj": "Q",
+   "inj": "",
    "derived": true,
    "priceTier": "model"
   },
   {
-   "id": "EXT-3118892",
-   "name": "Justin Watson",
-   "pos": "WR",
-   "team": "KC",
-   "opp": "LAR",
-   "game": "KC@LAR",
+   "id": "EXT-3054212",
+   "name": "Jonnu Smith",
+   "pos": "TE",
+   "team": "GB",
+   "opp": "BUF",
+   "game": "BUF@GB",
    "salary": 4200,
-   "fppg": 0.6,
+   "fppg": 1.1,
    "inj": "",
    "derived": true,
-   "priceTier": "flagged"
+   "priceTier": "model"
   },
   {
-   "id": "EXT-DEF-KC",
-   "name": "Kansas City Chiefs",
-   "pos": "D",
-   "team": "KC",
-   "opp": "LAR",
-   "game": "KC@LAR",
-   "salary": 4200,
-   "fppg": 7.5,
-   "inj": "",
-   "derived": true,
-   "priceTier": "flagged"
-  },
-  {
-   "id": "EXT-4243176",
-   "name": "Brady Russell",
-   "pos": "RB",
-   "team": "SEA",
-   "opp": "DAL",
-   "game": "DAL@SEA",
+   "id": "EXT-4433959",
+   "name": "Ben Yurosek",
+   "pos": "TE",
+   "team": "MIN",
+   "opp": "NE",
+   "game": "MIN@NE",
    "salary": 4100,
-   "fppg": 0.5,
+   "fppg": 0.9,
    "inj": "",
    "derived": true,
    "priceTier": "model"
@@ -1005,8 +1083,8 @@ window.MFFL_POOL_EXTENDED = {
    "name": "Brandon Johnson",
    "pos": "WR",
    "team": "PIT",
-   "opp": "HOU",
-   "game": "HOU@PIT",
+   "opp": "JAX",
+   "game": "PIT@JAX",
    "salary": 4100,
    "fppg": 0.5,
    "inj": "",
@@ -1014,116 +1092,25 @@ window.MFFL_POOL_EXTENDED = {
    "priceTier": "model"
   },
   {
-   "id": "EXT-4362504",
-   "name": "Brevin Jordan",
-   "pos": "TE",
-   "team": "HOU",
-   "opp": "PIT",
-   "game": "HOU@PIT",
-   "salary": 4100,
-   "fppg": 0.4,
-   "inj": "Q",
-   "derived": true,
-   "priceTier": "model"
-  },
-  {
-   "id": "EXT-4426496",
-   "name": "Cade Stover",
-   "pos": "TE",
-   "team": "HOU",
-   "opp": "PIT",
-   "game": "HOU@PIT",
-   "salary": 4100,
-   "fppg": 0.6,
-   "inj": "",
-   "derived": true,
-   "priceTier": "model"
-  },
-  {
-   "id": "EXT-4808759",
-   "name": "Camden Brown",
-   "pos": "WR",
-   "team": "DAL",
-   "opp": "SEA",
-   "game": "DAL@SEA",
-   "salary": 4100,
-   "fppg": 0.4,
-   "inj": "",
-   "derived": true,
-   "priceTier": "model"
-  },
-  {
-   "id": "EXT-4605951",
-   "name": "CJ Daniels",
-   "pos": "WR",
-   "team": "LAR",
-   "opp": "KC",
-   "game": "KC@LAR",
-   "salary": 4100,
-   "fppg": 0.5,
-   "inj": "",
-   "derived": true,
-   "priceTier": "model"
-  },
-  {
-   "id": "EXT-2983509",
-   "name": "Dare Ogunbowale",
-   "pos": "RB",
-   "team": "HOU",
-   "opp": "PIT",
-   "game": "HOU@PIT",
-   "salary": 4100,
-   "fppg": 0.5,
-   "inj": "",
-   "derived": true,
-   "priceTier": "model"
-  },
-  {
-   "id": "EXT-2975863",
-   "name": "Eric Saubert",
-   "pos": "TE",
-   "team": "SEA",
-   "opp": "DAL",
-   "game": "DAL@SEA",
-   "salary": 4100,
-   "fppg": 0.9,
-   "inj": "",
-   "derived": true,
-   "priceTier": "model"
-  },
-  {
-   "id": "EXT-DEF-HOU",
-   "name": "Houston Texans",
+   "id": "EXT-DEF-BUF",
+   "name": "Buffalo Bills",
    "pos": "D",
-   "team": "HOU",
-   "opp": "PIT",
-   "game": "HOU@PIT",
+   "team": "BUF",
+   "opp": "GB",
+   "game": "BUF@GB",
    "salary": 4100,
-   "fppg": 6.6,
+   "fppg": 6.8,
    "inj": "",
    "derived": true,
    "priceTier": "flagged"
   },
   {
-   "id": "EXT-4383396",
-   "name": "Hunter Luepke",
-   "pos": "RB",
-   "team": "DAL",
-   "opp": "SEA",
-   "game": "DAL@SEA",
-   "salary": 4100,
-   "fppg": 0.6,
-   "inj": "",
-   "derived": true,
-   "priceTier": "model"
-  },
-  {
-   "id": "EXT-4431196",
-   "name": "Jake Briningstool",
-   "pos": "TE",
-   "team": "KC",
-   "opp": "LAR",
-   "game": "KC@LAR",
+   "id": "EXT-5085024",
+   "name": "CJ Williams",
+   "pos": "WR",
+   "team": "JAX",
+   "opp": "PIT",
+   "game": "PIT@JAX",
    "salary": 4100,
    "fppg": 0.5,
    "inj": "",
@@ -1131,12 +1118,51 @@ window.MFFL_POOL_EXTENDED = {
    "priceTier": "model"
   },
   {
-   "id": "EXT-4361988",
-   "name": "James Mitchell",
+   "id": "EXT-4429805",
+   "name": "Frank Gore Jr.",
+   "pos": "RB",
+   "team": "BUF",
+   "opp": "GB",
+   "game": "BUF@GB",
+   "salary": 4100,
+   "fppg": 0.2,
+   "inj": "",
+   "derived": true,
+   "priceTier": "flagged"
+  },
+  {
+   "id": "EXT-DEF-GB",
+   "name": "Green Bay Packers",
+   "pos": "D",
+   "team": "GB",
+   "opp": "BUF",
+   "game": "BUF@GB",
+   "salary": 4100,
+   "fppg": 7.2,
+   "inj": "",
+   "derived": true,
+   "priceTier": "flagged"
+  },
+  {
+   "id": "EXT-DEF-JAX",
+   "name": "Jacksonville Jaguars",
+   "pos": "D",
+   "team": "JAX",
+   "opp": "PIT",
+   "game": "PIT@JAX",
+   "salary": 4100,
+   "fppg": 7,
+   "inj": "",
+   "derived": true,
+   "priceTier": "flagged"
+  },
+  {
+   "id": "EXT-4688552",
+   "name": "Keleki Latu",
    "pos": "TE",
-   "team": "DAL",
-   "opp": "SEA",
-   "game": "DAL@SEA",
+   "team": "BUF",
+   "opp": "GB",
+   "game": "BUF@GB",
    "salary": 4100,
    "fppg": 1,
    "inj": "",
@@ -1144,14 +1170,14 @@ window.MFFL_POOL_EXTENDED = {
    "priceTier": "model"
   },
   {
-   "id": "EXT-4685489",
-   "name": "Jaydn Ott",
+   "id": "EXT-4911851",
+   "name": "LeQuint Allen Jr.",
    "pos": "RB",
-   "team": "KC",
-   "opp": "LAR",
-   "game": "KC@LAR",
+   "team": "JAX",
+   "opp": "PIT",
+   "game": "PIT@JAX",
    "salary": 4100,
-   "fppg": 0.6,
+   "fppg": 0.4,
    "inj": "",
    "derived": true,
    "priceTier": "model"
@@ -1161,8 +1187,8 @@ window.MFFL_POOL_EXTENDED = {
    "name": "Lew Nichols",
    "pos": "RB",
    "team": "PIT",
-   "opp": "HOU",
-   "game": "HOU@PIT",
+   "opp": "JAX",
+   "game": "PIT@JAX",
    "salary": 4100,
    "fppg": 0.6,
    "inj": "",
@@ -1170,64 +1196,38 @@ window.MFFL_POOL_EXTENDED = {
    "priceTier": "model"
   },
   {
-   "id": "EXT-DEF-LAR",
-   "name": "Los Angeles Rams",
-   "pos": "D",
-   "team": "LAR",
-   "opp": "KC",
-   "game": "KC@LAR",
-   "salary": 4100,
-   "fppg": 6.9,
-   "inj": "",
-   "derived": true,
-   "priceTier": "flagged"
-  },
-  {
-   "id": "EXT-4372096",
-   "name": "Luke Schoonmaker",
-   "pos": "TE",
-   "team": "DAL",
-   "opp": "SEA",
-   "game": "DAL@SEA",
-   "salary": 4100,
-   "fppg": 0.7,
-   "inj": "",
-   "derived": true,
-   "priceTier": "model"
-  },
-  {
-   "id": "EXT-4605841",
-   "name": "Nate Carter",
+   "id": "EXT-4039505",
+   "name": "Reggie Gilliam",
    "pos": "RB",
-   "team": "KC",
-   "opp": "LAR",
-   "game": "KC@LAR",
+   "team": "NE",
+   "opp": "MIN",
+   "game": "MIN@NE",
    "salary": 4100,
    "fppg": 0.3,
-   "inj": "",
+   "inj": "Q",
    "derived": true,
    "priceTier": "model"
   },
   {
-   "id": "EXT-4037457",
-   "name": "Travis Homer",
-   "pos": "RB",
-   "team": "PIT",
-   "opp": "HOU",
-   "game": "HOU@PIT",
+   "id": "EXT-4917427",
+   "name": "Tanner Koziol",
+   "pos": "TE",
+   "team": "JAX",
+   "opp": "PIT",
+   "game": "PIT@JAX",
    "salary": 4100,
-   "fppg": 0.2,
+   "fppg": 0.8,
    "inj": "",
    "derived": true,
    "priceTier": "model"
   },
   {
-   "id": "EXT-4035693",
-   "name": "Velus Jones Jr.",
-   "pos": "RB",
-   "team": "SEA",
-   "opp": "DAL",
-   "game": "DAL@SEA",
+   "id": "EXT-4241476",
+   "name": "Tyrell Shavers",
+   "pos": "WR",
+   "team": "BUF",
+   "opp": "GB",
+   "game": "BUF@GB",
    "salary": 4100,
    "fppg": 0.5,
    "inj": "",
@@ -1235,12 +1235,25 @@ window.MFFL_POOL_EXTENDED = {
    "priceTier": "model"
   },
   {
+   "id": "EXT-4047646",
+   "name": "A.J. Brown",
+   "pos": "WR",
+   "team": "NE",
+   "opp": "MIN",
+   "game": "MIN@NE",
+   "salary": 4000,
+   "fppg": 4.6,
+   "inj": "IR",
+   "derived": true,
+   "priceTier": "flagged"
+  },
+  {
    "id": "EXT-4035656",
    "name": "Ben Skowronek",
    "pos": "WR",
    "team": "PIT",
-   "opp": "HOU",
-   "game": "HOU@PIT",
+   "opp": "JAX",
+   "game": "PIT@JAX",
    "salary": 4000,
    "fppg": 1.6,
    "inj": "IR",
@@ -1248,155 +1261,142 @@ window.MFFL_POOL_EXTENDED = {
    "priceTier": "flagged"
   },
   {
-   "id": "EXT-4596602",
-   "name": "Brashard Smith",
-   "pos": "RB",
-   "team": "KC",
-   "opp": "LAR",
-   "game": "KC@LAR",
-   "salary": 4000,
-   "fppg": 0.2,
-   "inj": "IR",
-   "derived": true,
-   "priceTier": "flagged"
-  },
-  {
-   "id": "EXT-16800",
-   "name": "Davante Adams",
+   "id": "EXT-4578436",
+   "name": "Coleman Owen",
    "pos": "WR",
-   "team": "LAR",
-   "opp": "KC",
-   "game": "KC@LAR",
+   "team": "GB",
+   "opp": "BUF",
+   "game": "BUF@GB",
    "salary": 4000,
-   "fppg": 15.5,
-   "inj": "IR",
-   "derived": true,
-   "priceTier": "flagged"
-  },
-  {
-   "id": "EXT-4426553",
-   "name": "Davis Allen",
-   "pos": "TE",
-   "team": "LAR",
-   "opp": "KC",
-   "game": "KC@LAR",
-   "salary": 4000,
-   "fppg": 3.4,
-   "inj": "IR",
-   "derived": true,
-   "priceTier": "flagged"
-  },
-  {
-   "id": "EXT-4678006",
-   "name": "Elijah Arroyo",
-   "pos": "TE",
-   "team": "SEA",
-   "opp": "DAL",
-   "game": "DAL@SEA",
-   "salary": 4000,
-   "fppg": 0.4,
-   "inj": "IR",
-   "derived": true,
-   "priceTier": "flagged"
-  },
-  {
-   "id": "EXT-4429835",
-   "name": "George Holani",
-   "pos": "RB",
-   "team": "SEA",
-   "opp": "DAL",
-   "game": "DAL@SEA",
-   "salary": 4000,
-   "fppg": 3.1,
-   "inj": "IR",
-   "derived": true,
-   "priceTier": "flagged"
-  },
-  {
-   "id": "EXT-4586312",
-   "name": "Jaylin Noel",
-   "pos": "WR",
-   "team": "HOU",
-   "opp": "PIT",
-   "game": "HOU@PIT",
-   "salary": 4000,
-   "fppg": 8.6,
-   "inj": "IR",
-   "derived": true,
-   "priceTier": "flagged"
-  },
-  {
-   "id": "EXT-4685409",
-   "name": "Jordan Hudson",
-   "pos": "WR",
-   "team": "DAL",
-   "opp": "SEA",
-   "game": "DAL@SEA",
-   "salary": 4000,
-   "fppg": 0,
-   "inj": "",
-   "derived": true,
-   "priceTier": "flagged"
-  },
-  {
-   "id": "EXT-4569382",
-   "name": "Jordan Whittington",
-   "pos": "WR",
-   "team": "LAR",
-   "opp": "KC",
-   "game": "KC@LAR",
-   "salary": 4000,
-   "fppg": 0.3,
-   "inj": "IR",
-   "derived": true,
-   "priceTier": "flagged"
-  },
-  {
-   "id": "EXT-4683159",
-   "name": "Lewis Bond",
-   "pos": "WR",
-   "team": "HOU",
-   "opp": "PIT",
-   "game": "HOU@PIT",
-   "salary": 4000,
-   "fppg": 0,
-   "inj": "",
-   "derived": true,
-   "priceTier": "flagged"
-  },
-  {
-   "id": "EXT-4372716",
-   "name": "Nikko Remigio",
-   "pos": "WR",
-   "team": "HOU",
-   "opp": "PIT",
-   "game": "HOU@PIT",
-   "salary": 4000,
-   "fppg": -0.1,
+   "fppg": -0.5,
    "inj": "",
    "derived": true,
    "priceTier": "floor"
   },
   {
-   "id": "EXT-4426515",
-   "name": "Puka Nacua",
-   "pos": "WR",
-   "team": "LAR",
-   "opp": "KC",
-   "game": "KC@LAR",
+   "id": "EXT-4832846",
+   "name": "Demond Claiborne",
+   "pos": "RB",
+   "team": "MIN",
+   "opp": "NE",
+   "game": "MIN@NE",
    "salary": 4000,
-   "fppg": 21.1,
+   "fppg": 0.8,
    "inj": "IR",
    "derived": true,
    "priceTier": "flagged"
+  },
+  {
+   "id": "EXT-4037235",
+   "name": "Greg Dortch",
+   "pos": "WR",
+   "team": "BUF",
+   "opp": "GB",
+   "game": "BUF@GB",
+   "salary": 4000,
+   "fppg": 0.1,
+   "inj": "",
+   "derived": true,
+   "priceTier": "floor"
+  },
+  {
+   "id": "EXT-4573699",
+   "name": "Jackson Hawes",
+   "pos": "TE",
+   "team": "BUF",
+   "opp": "GB",
+   "game": "BUF@GB",
+   "salary": 4000,
+   "fppg": 0.2,
+   "inj": "",
+   "derived": true,
+   "priceTier": "floor"
+  },
+  {
+   "id": "EXT-4362249",
+   "name": "Jayden Reed",
+   "pos": "WR",
+   "team": "GB",
+   "opp": "BUF",
+   "game": "BUF@GB",
+   "salary": 4000,
+   "fppg": 2.2,
+   "inj": "IR",
+   "derived": true,
+   "priceTier": "flagged"
+  },
+  {
+   "id": "EXT-3921690",
+   "name": "Josh Oliver",
+   "pos": "TE",
+   "team": "MIN",
+   "opp": "NE",
+   "game": "MIN@NE",
+   "salary": 4000,
+   "fppg": 2,
+   "inj": "IR",
+   "derived": true,
+   "priceTier": "flagged"
+  },
+  {
+   "id": "EXT-4242433",
+   "name": "Joshua Palmer",
+   "pos": "WR",
+   "team": "BUF",
+   "opp": "GB",
+   "game": "BUF@GB",
+   "salary": 4000,
+   "fppg": 4.3,
+   "inj": "IR",
+   "derived": true,
+   "priceTier": "flagged"
+  },
+  {
+   "id": "EXT-4431346",
+   "name": "Mark Redman",
+   "pos": "TE",
+   "team": "GB",
+   "opp": "BUF",
+   "game": "BUF@GB",
+   "salary": 4000,
+   "fppg": 0.2,
+   "inj": "",
+   "derived": true,
+   "priceTier": "floor"
+  },
+  {
+   "id": "EXT-4878695",
+   "name": "Max Bredeson",
+   "pos": "RB",
+   "team": "MIN",
+   "opp": "NE",
+   "game": "MIN@NE",
+   "salary": 4000,
+   "fppg": 0,
+   "inj": "",
+   "derived": true,
+   "priceTier": "floor"
+  },
+  {
+   "id": "EXT-4244049",
+   "name": "Quintin Morris",
+   "pos": "TE",
+   "team": "JAX",
+   "opp": "PIT",
+   "game": "PIT@JAX",
+   "salary": 4000,
+   "fppg": 0.1,
+   "inj": "",
+   "derived": true,
+   "priceTier": "floor"
   },
   {
    "id": "EXT-4693370",
    "name": "Riley Nowakowski",
    "pos": "RB",
    "team": "PIT",
-   "opp": "HOU",
-   "game": "HOU@PIT",
+   "opp": "JAX",
+   "game": "PIT@JAX",
    "salary": 4000,
    "fppg": 0,
    "inj": "",
@@ -1408,8 +1408,8 @@ window.MFFL_POOL_EXTENDED = {
    "name": "Robert Tonyan",
    "pos": "TE",
    "team": "PIT",
-   "opp": "HOU",
-   "game": "HOU@PIT",
+   "opp": "JAX",
+   "game": "PIT@JAX",
    "salary": 4000,
    "fppg": 0.1,
    "inj": "",
@@ -1417,53 +1417,53 @@ window.MFFL_POOL_EXTENDED = {
    "priceTier": "floor"
   },
   {
-   "id": "EXT-4570037",
-   "name": "Terrance Ferguson",
-   "pos": "TE",
-   "team": "LAR",
-   "opp": "KC",
-   "game": "KC@LAR",
-   "salary": 4000,
-   "fppg": 5.3,
-   "inj": "IR",
-   "derived": true,
-   "priceTier": "flagged"
-  },
-  {
-   "id": "EXT-4429676",
-   "name": "Tyler Goodson",
-   "pos": "RB",
-   "team": "DAL",
-   "opp": "SEA",
-   "game": "DAL@SEA",
-   "salary": 4000,
-   "fppg": 2.9,
-   "inj": "IR",
-   "derived": true,
-   "priceTier": "flagged"
-  },
-  {
-   "id": "EXT-4362921",
-   "name": "Tyquan Thornton",
+   "id": "EXT-4683153",
+   "name": "Skyler Bell",
    "pos": "WR",
-   "team": "KC",
-   "opp": "LAR",
-   "game": "KC@LAR",
+   "team": "BUF",
+   "opp": "GB",
+   "game": "BUF@GB",
    "salary": 4000,
-   "fppg": 10.6,
+   "fppg": 0,
+   "inj": "",
+   "derived": true,
+   "priceTier": "floor"
+  },
+  {
+   "id": "EXT-4037457",
+   "name": "Travis Homer",
+   "pos": "RB",
+   "team": "PIT",
+   "opp": "JAX",
+   "game": "PIT@JAX",
+   "salary": 4000,
+   "fppg": 0.1,
+   "inj": "",
+   "derived": true,
+   "priceTier": "floor"
+  },
+  {
+   "id": "EXT-4432710",
+   "name": "TreVeyon Henderson",
+   "pos": "RB",
+   "team": "NE",
+   "opp": "MIN",
+   "game": "MIN@NE",
+   "salary": 4000,
+   "fppg": 5.2,
    "inj": "IR",
    "derived": true,
    "priceTier": "flagged"
   },
   {
-   "id": "EXT-DEF-DAL",
-   "name": "Dallas Cowboys",
+   "id": "EXT-DEF-NE",
+   "name": "New England Patriots",
    "pos": "D",
-   "team": "DAL",
-   "opp": "SEA",
-   "game": "DAL@SEA",
-   "salary": 3700,
-   "fppg": 4,
+   "team": "NE",
+   "opp": "MIN",
+   "game": "MIN@NE",
+   "salary": 3900,
+   "fppg": 5.7,
    "inj": "",
    "derived": true,
    "priceTier": "flagged"
@@ -1471,910 +1471,474 @@ window.MFFL_POOL_EXTENDED = {
  ]
 };
 window.MFFL_HISTORY_EXTENDED = {
- "EXT-3912547": [
+ "EXT-4431431": [
   {
    "week": 1,
-   "pts": 0.52,
-   "opp": "NE"
-  },
-  {
-   "week": 3,
-   "pts": 32.66,
-   "opp": "WSH"
-  },
-  {
-   "week": 4,
-   "pts": 14.32,
-   "opp": "LAC"
-  },
-  {
-   "week": 5,
-   "pts": 10.3,
-   "opp": "SF"
-  },
-  {
-   "week": 6,
-   "pts": 13.02,
-   "opp": "DEN"
-  },
-  {
-   "week": 7,
-   "pts": 14.98,
-   "opp": "KC"
-  },
-  {
-   "week": 8,
-   "pts": 18.52,
-   "opp": "CHI"
-  },
-  {
-   "week": 12,
-   "pts": 17.04,
-   "opp": "SF"
-  }
- ],
- "EXT-3924327": [
-  {
-   "week": 1,
-   "pts": 12.78,
-   "opp": "NE"
-  },
-  {
-   "week": 2,
-   "pts": 21.4,
-   "opp": "ARI"
-  },
-  {
-   "week": 9,
-   "pts": 12.6,
-   "opp": "ARI"
-  },
-  {
-   "week": 10,
-   "pts": 15.6,
-   "opp": "LV"
-  }
- ],
- "EXT-4685512": [
-  {
-   "week": 1,
-   "pts": 6.8,
-   "opp": "NE"
-  },
-  {
-   "week": 2,
-   "pts": 4.5,
-   "opp": "ARI"
-  },
-  {
-   "week": 3,
-   "pts": 0.7,
-   "opp": "WSH"
-  },
-  {
-   "week": 8,
-   "pts": 4.7,
-   "opp": "CHI"
-  },
-  {
-   "week": 9,
-   "pts": 9.8,
-   "opp": "ARI"
-  },
-  {
-   "week": 10,
-   "pts": 10.9,
-   "opp": "LV"
-  },
-  {
-   "week": 12,
-   "pts": 3.9,
-   "opp": "SF"
-  }
- ],
- "EXT-2977187": [
-  {
-   "week": 1,
-   "pts": 4.5,
-   "opp": "NE"
-  },
-  {
-   "week": 2,
-   "pts": 3,
-   "opp": "ARI"
-  },
-  {
-   "week": 3,
-   "pts": 12.6,
-   "opp": "WSH"
-  },
-  {
-   "week": 4,
-   "pts": 1.8,
-   "opp": "LAC"
-  },
-  {
-   "week": 5,
-   "pts": 2.5,
-   "opp": "SF"
-  },
-  {
-   "week": 6,
-   "pts": 7.5,
-   "opp": "DEN"
-  },
-  {
-   "week": 7,
-   "pts": 3,
-   "opp": "KC"
-  },
-  {
-   "week": 8,
-   "pts": 7.2,
-   "opp": "CHI"
-  },
-  {
-   "week": 9,
-   "pts": 4.7,
-   "opp": "ARI"
-  },
-  {
-   "week": 10,
-   "pts": 9.9,
-   "opp": "LV"
-  },
-  {
-   "week": 12,
-   "pts": 11.8,
-   "opp": "SF"
-  }
- ],
- "EXT-4576297": [
-  {
-   "week": 1,
-   "pts": 2.3,
-   "opp": "NE"
-  },
-  {
-   "week": 2,
-   "pts": 7.4,
-   "opp": "ARI"
-  },
-  {
-   "week": 3,
-   "pts": 9.4,
-   "opp": "WSH"
-  },
-  {
-   "week": 4,
-   "pts": 1.7,
-   "opp": "LAC"
-  },
-  {
-   "week": 5,
-   "pts": 3.5,
-   "opp": "SF"
-  },
-  {
-   "week": 6,
-   "pts": 3.1,
-   "opp": "DEN"
-  },
-  {
-   "week": 7,
-   "pts": 6.6,
-   "opp": "KC"
-  },
-  {
-   "week": 8,
-   "pts": 3.3,
-   "opp": "CHI"
-  },
-  {
-   "week": 9,
-   "pts": 14,
-   "opp": "ARI"
-  },
-  {
-   "week": 10,
-   "pts": 3.4,
-   "opp": "LV"
-  },
-  {
-   "week": 12,
-   "pts": 3.6,
-   "opp": "SF"
-  }
- ],
- "EXT-4032473": [
-  {
-   "week": 1,
-   "pts": 0.9,
-   "opp": "NE"
-  },
-  {
-   "week": 2,
-   "pts": 5.4,
-   "opp": "ARI"
-  },
-  {
-   "week": 3,
-   "pts": 2.4,
-   "opp": "WSH"
-  },
-  {
-   "week": 4,
-   "pts": 11.8,
-   "opp": "LAC"
-  },
-  {
-   "week": 5,
-   "pts": 3.3,
-   "opp": "SF"
-  },
-  {
-   "week": 6,
-   "pts": 9.3,
-   "opp": "DEN"
-  },
-  {
-   "week": 7,
    "pts": 1.1,
-   "opp": "KC"
+   "opp": "SEA"
   },
   {
-   "week": 10,
+   "week": 2,
+   "pts": 0,
+   "opp": "PIT"
+  },
+  {
+   "week": 3,
+   "pts": 3.2,
+   "opp": "JAX"
+  },
+  {
+   "week": 5,
+   "pts": 4.4,
+   "opp": "LV"
+  },
+  {
+   "week": 6,
+   "pts": 5.7,
+   "opp": "NYJ"
+  },
+  {
+   "week": 7,
    "pts": 1.3,
-   "opp": "LV"
+   "opp": "CHI"
+  },
+  {
+   "week": 8,
+   "pts": 3.8,
+   "opp": "MIA"
+  },
+  {
+   "week": 9,
+   "pts": 11.5,
+   "opp": "GB"
+  },
+  {
+   "week": 10,
+   "pts": 2.5,
+   "opp": "DET"
   },
   {
    "week": 12,
-   "pts": 0,
-   "opp": "SF"
-  }
- ],
- "EXT-4243176": [
-  {
-   "week": 1,
-   "pts": 3,
-   "opp": "NE"
-  },
-  {
-   "week": 3,
-   "pts": 2.5,
-   "opp": "WSH"
-  }
- ],
- "EXT-4429835": [
-  {
-   "week": 1,
-   "pts": 2.9,
-   "opp": "NE"
-  },
-  {
-   "week": 2,
-   "pts": 2,
-   "opp": "ARI"
-  },
-  {
-   "week": 3,
-   "pts": 8.3,
-   "opp": "WSH"
-  },
-  {
-   "week": 4,
-   "pts": 2.5,
-   "opp": "LAC"
-  },
-  {
-   "week": 5,
-   "pts": 3.1,
-   "opp": "SF"
-  },
-  {
-   "week": 6,
-   "pts": 8,
-   "opp": "DEN"
-  },
-  {
-   "week": 7,
    "pts": 2.8,
-   "opp": "KC"
-  },
-  {
-   "week": 8,
-   "pts": 0.9,
-   "opp": "CHI"
-  }
- ],
- "EXT-4430878": [
-  {
-   "week": 1,
-   "pts": 25.2,
-   "opp": "NE"
-  },
-  {
-   "week": 2,
-   "pts": 41,
-   "opp": "ARI"
-  },
-  {
-   "week": 3,
-   "pts": 33.36,
-   "opp": "WSH"
-  },
-  {
-   "week": 4,
-   "pts": 10.1,
    "opp": "LAC"
   },
   {
+   "week": 13,
+   "pts": 1.6,
+   "opp": "BUF"
+  }
+ ],
+ "EXT-4431452": [
+  {
+   "week": 1,
+   "pts": 12.82,
+   "opp": "SEA"
+  },
+  {
+   "week": 2,
+   "pts": 9.02,
+   "opp": "PIT"
+  },
+  {
+   "week": 3,
+   "pts": 5.76,
+   "opp": "JAX"
+  },
+  {
+   "week": 4,
+   "pts": 27.16,
+   "opp": "BUF"
+  },
+  {
    "week": 5,
-   "pts": 23.3,
-   "opp": "SF"
+   "pts": 42.46,
+   "opp": "LV"
   },
   {
    "week": 6,
-   "pts": 22.4,
-   "opp": "DEN"
-  },
-  {
-   "week": 7,
-   "pts": 29.8,
-   "opp": "KC"
-  },
-  {
-   "week": 8,
    "pts": 23.8,
+   "opp": "NYJ"
+  },
+  {
+   "week": 7,
+   "pts": 31.44,
    "opp": "CHI"
   },
   {
-   "week": 9,
-   "pts": 8.6,
-   "opp": "ARI"
-  },
-  {
-   "week": 10,
-   "pts": 30.1,
-   "opp": "LV"
-  },
-  {
-   "week": 12,
-   "pts": 26.3,
-   "opp": "SF"
-  }
- ],
- "EXT-4259553": [
-  {
-   "week": 1,
-   "pts": 1.42,
-   "opp": "SF"
-  }
- ],
- "EXT-12483": [
-  {
-   "week": 1,
-   "pts": 5.1,
-   "opp": "SF"
-  },
-  {
-   "week": 2,
-   "pts": 30.98,
-   "opp": "NYG"
-  },
-  {
-   "week": 3,
-   "pts": 25.9,
-   "opp": "DEN"
-  },
-  {
-   "week": 4,
-   "pts": 14.68,
-   "opp": "PHI"
-  },
-  {
-   "week": 5,
-   "pts": 30.32,
-   "opp": "BUF"
-  },
-  {
-   "week": 6,
-   "pts": 16.88,
-   "opp": "ARI"
-  },
-  {
-   "week": 7,
-   "pts": 18.5,
-   "opp": "LV"
-  },
-  {
    "week": 8,
-   "pts": 9.28,
-   "opp": "LAC"
+   "pts": 22.46,
+   "opp": "MIA"
   },
   {
    "week": 9,
-   "pts": 12.22,
-   "opp": "WSH"
-  },
-  {
-   "week": 10,
-   "pts": 20.76,
-   "opp": "ARI"
-  },
-  {
-   "week": 12,
-   "pts": 4.6,
+   "pts": 21.26,
    "opp": "GB"
-  }
- ],
- "EXT-4887558": [
-  {
-   "week": 1,
-   "pts": 0.3,
-   "opp": "NE"
-  },
-  {
-   "week": 2,
-   "pts": 9.2,
-   "opp": "ARI"
-  },
-  {
-   "week": 3,
-   "pts": 1.4,
-   "opp": "WSH"
-  },
-  {
-   "week": 4,
-   "pts": 25.5,
-   "opp": "LAC"
-  },
-  {
-   "week": 5,
-   "pts": 12.2,
-   "opp": "SF"
-  },
-  {
-   "week": 6,
-   "pts": 5.2,
-   "opp": "DEN"
-  },
-  {
-   "week": 7,
-   "pts": 21,
-   "opp": "KC"
-  }
- ],
- "EXT-4429096": [
-  {
-   "week": 1,
-   "pts": 5.4,
-   "opp": "SF"
-  },
-  {
-   "week": 2,
-   "pts": 9.7,
-   "opp": "NYG"
-  },
-  {
-   "week": 3,
-   "pts": 2.5,
-   "opp": "DEN"
-  },
-  {
-   "week": 4,
-   "pts": 2.6,
-   "opp": "PHI"
-  },
-  {
-   "week": 5,
-   "pts": 14.7,
-   "opp": "BUF"
-  },
-  {
-   "week": 6,
-   "pts": 13,
-   "opp": "ARI"
-  },
-  {
-   "week": 7,
-   "pts": 16.6,
-   "opp": "LV"
-  },
-  {
-   "week": 8,
-   "pts": 13.3,
-   "opp": "LAC"
-  },
-  {
-   "week": 9,
-   "pts": 11.8,
-   "opp": "WSH"
   },
   {
    "week": 10,
-   "pts": 22.4,
-   "opp": "ARI"
-  },
-  {
-   "week": 12,
-   "pts": 30.5,
-   "opp": "GB"
+   "pts": 3.02,
+   "opp": "DET"
   }
  ],
- "EXT-4243003": [
+ "EXT-4569173": [
   {
    "week": 1,
-   "pts": 2.9,
-   "opp": "SF"
-  },
-  {
-   "week": 10,
-   "pts": 8.1,
-   "opp": "ARI"
-  }
- ],
- "EXT-4430737": [
-  {
-   "week": 1,
-   "pts": 14,
-   "opp": "SF"
+   "pts": 12,
+   "opp": "SEA"
   },
   {
    "week": 2,
-   "pts": 14.7,
-   "opp": "NYG"
+   "pts": 3.1,
+   "opp": "PIT"
   },
   {
    "week": 3,
-   "pts": 18.8,
-   "opp": "DEN"
+   "pts": 5.3,
+   "opp": "JAX"
   },
   {
    "week": 4,
-   "pts": 31.7,
-   "opp": "PHI"
-  },
-  {
-   "week": 5,
-   "pts": 16.6,
+   "pts": 16.9,
    "opp": "BUF"
   },
   {
-   "week": 6,
-   "pts": 8.2,
-   "opp": "ARI"
-  },
-  {
-   "week": 7,
-   "pts": 17.1,
-   "opp": "LV"
-  },
-  {
-   "week": 8,
-   "pts": 12.4,
-   "opp": "LAC"
-  },
-  {
-   "week": 9,
-   "pts": 7.6,
-   "opp": "WSH"
-  },
-  {
-   "week": 10,
-   "pts": 4.2,
-   "opp": "ARI"
-  },
-  {
-   "week": 12,
-   "pts": 14.5,
-   "opp": "GB"
-  }
- ],
- "EXT-4426515": [
-  {
-   "week": 1,
-   "pts": 9.9,
-   "opp": "SF"
-  },
-  {
-   "week": 4,
-   "pts": 26.2,
-   "opp": "PHI"
-  },
-  {
    "week": 5,
-   "pts": 32.2,
-   "opp": "BUF"
-  },
-  {
-   "week": 6,
-   "pts": 11,
-   "opp": "ARI"
-  },
-  {
-   "week": 7,
-   "pts": 17.8,
-   "opp": "LV"
-  },
-  {
-   "week": 8,
-   "pts": 19.5,
-   "opp": "LAC"
-  },
-  {
-   "week": 9,
-   "pts": 31,
-   "opp": "WSH"
-  }
- ],
- "EXT-4426553": [
-  {
-   "week": 1,
-   "pts": 1.8,
-   "opp": "SF"
-  },
-  {
-   "week": 2,
-   "pts": 1.2,
-   "opp": "NYG"
-  },
-  {
-   "week": 3,
-   "pts": 2.9,
-   "opp": "DEN"
-  },
-  {
-   "week": 4,
-   "pts": 0,
-   "opp": "PHI"
-  },
-  {
-   "week": 5,
-   "pts": 3.4,
-   "opp": "BUF"
-  },
-  {
-   "week": 6,
-   "pts": 0,
-   "opp": "ARI"
-  },
-  {
-   "week": 7,
    "pts": 16,
    "opp": "LV"
   },
   {
+   "week": 6,
+   "pts": 3.6,
+   "opp": "NYJ"
+  },
+  {
+   "week": 7,
+   "pts": 20,
+   "opp": "CHI"
+  },
+  {
    "week": 8,
-   "pts": 1.8,
-   "opp": "LAC"
+   "pts": 10.5,
+   "opp": "MIA"
+  },
+  {
+   "week": 9,
+   "pts": 13.3,
+   "opp": "GB"
   },
   {
    "week": 10,
-   "pts": 8.4,
-   "opp": "ARI"
+   "pts": 1,
+   "opp": "DET"
   },
   {
    "week": 12,
-   "pts": 2.4,
-   "opp": "GB"
+   "pts": 43,
+   "opp": "LAC"
+  },
+  {
+   "week": 13,
+   "pts": 13.6,
+   "opp": "BUF"
   }
  ],
- "EXT-16800": [
+ "EXT-4427095": [
+  {
+   "week": 1,
+   "pts": 4.5,
+   "opp": "SEA"
+  },
+  {
+   "week": 2,
+   "pts": 1.4,
+   "opp": "PIT"
+  },
+  {
+   "week": 3,
+   "pts": 4.3,
+   "opp": "JAX"
+  },
+  {
+   "week": 4,
+   "pts": 2.5,
+   "opp": "BUF"
+  },
+  {
+   "week": 5,
+   "pts": 20.5,
+   "opp": "LV"
+  },
+  {
+   "week": 6,
+   "pts": 16.1,
+   "opp": "NYJ"
+  },
+  {
+   "week": 7,
+   "pts": 3.8,
+   "opp": "CHI"
+  },
+  {
+   "week": 8,
+   "pts": 15.1,
+   "opp": "MIA"
+  },
+  {
+   "week": 9,
+   "pts": 15.7,
+   "opp": "GB"
+  },
+  {
+   "week": 10,
+   "pts": 0.9,
+   "opp": "DET"
+  },
+  {
+   "week": 12,
+   "pts": 3,
+   "opp": "LAC"
+  },
+  {
+   "week": 13,
+   "pts": 10.1,
+   "opp": "BUF"
+  }
+ ],
+ "EXT-4698253": [
+  {
+   "week": 1,
+   "pts": 1.9,
+   "opp": "SEA"
+  },
+  {
+   "week": 8,
+   "pts": 0.6,
+   "opp": "MIA"
+  },
+  {
+   "week": 9,
+   "pts": 0.4,
+   "opp": "GB"
+  },
+  {
+   "week": 10,
+   "pts": 8.7,
+   "opp": "DET"
+  },
+  {
+   "week": 12,
+   "pts": 0.4,
+   "opp": "LAC"
+  }
+ ],
+ "EXT-4361432": [
+  {
+   "week": 1,
+   "pts": 0,
+   "opp": "SEA"
+  },
+  {
+   "week": 2,
+   "pts": 11.1,
+   "opp": "PIT"
+  },
+  {
+   "week": 3,
+   "pts": 6.4,
+   "opp": "JAX"
+  },
+  {
+   "week": 4,
+   "pts": 20.8,
+   "opp": "BUF"
+  },
+  {
+   "week": 5,
+   "pts": 2.1,
+   "opp": "LV"
+  },
+  {
+   "week": 6,
+   "pts": 10.7,
+   "opp": "NYJ"
+  },
+  {
+   "week": 13,
+   "pts": 3.4,
+   "opp": "BUF"
+  }
+ ],
+ "EXT-4831959": [
+  {
+   "week": 1,
+   "pts": 6.7,
+   "opp": "SEA"
+  },
+  {
+   "week": 2,
+   "pts": 3.5,
+   "opp": "PIT"
+  },
+  {
+   "week": 4,
+   "pts": 1.7,
+   "opp": "BUF"
+  },
+  {
+   "week": 5,
+   "pts": 8.2,
+   "opp": "LV"
+  },
+  {
+   "week": 6,
+   "pts": 1.6,
+   "opp": "NYJ"
+  },
+  {
+   "week": 7,
+   "pts": 13.1,
+   "opp": "CHI"
+  },
+  {
+   "week": 8,
+   "pts": 1,
+   "opp": "MIA"
+  },
+  {
+   "week": 9,
+   "pts": 6.7,
+   "opp": "GB"
+  },
+  {
+   "week": 10,
+   "pts": 1.1,
+   "opp": "DET"
+  },
+  {
+   "week": 12,
+   "pts": 8.4,
+   "opp": "LAC"
+  },
+  {
+   "week": 13,
+   "pts": 13.1,
+   "opp": "BUF"
+  }
+ ],
+ "EXT-4047646": [
   {
    "week": 1,
    "pts": 4.1,
-   "opp": "SF"
-  },
-  {
-   "week": 2,
-   "pts": 38.5,
-   "opp": "NYG"
-  },
-  {
-   "week": 3,
-   "pts": 20.2,
-   "opp": "DEN"
-  },
-  {
-   "week": 4,
-   "pts": 5.2,
-   "opp": "PHI"
-  },
-  {
-   "week": 5,
-   "pts": 19.6,
-   "opp": "BUF"
+   "opp": "SEA"
   },
   {
    "week": 6,
-   "pts": 5.4,
-   "opp": "ARI"
-  }
- ],
- "EXT-4242557": [
-  {
-   "week": 1,
-   "pts": 1.1,
-   "opp": "SF"
-  },
-  {
-   "week": 2,
-   "pts": 2.5,
-   "opp": "NYG"
-  },
-  {
-   "week": 3,
-   "pts": 0,
-   "opp": "DEN"
-  },
-  {
-   "week": 5,
-   "pts": 0.8,
-   "opp": "BUF"
-  },
-  {
-   "week": 6,
-   "pts": 11.6,
-   "opp": "ARI"
+   "pts": 4.2,
+   "opp": "NYJ"
   },
   {
    "week": 7,
+   "pts": 6.3,
+   "opp": "CHI"
+  },
+  {
+   "week": 10,
+   "pts": 3.7,
+   "opp": "DET"
+  }
+ ],
+ "EXT-8439": [
+  {
+   "week": 1,
+   "pts": 12.54,
+   "opp": "ATL"
+  },
+  {
+   "week": 2,
+   "pts": 4.98,
+   "opp": "NE"
+  },
+  {
+   "week": 3,
+   "pts": 23.68,
+   "opp": "CIN"
+  },
+  {
+   "week": 4,
+   "pts": 23.96,
+   "opp": "CLE"
+  },
+  {
+   "week": 5,
+   "pts": 22,
+   "opp": "IND"
+  },
+  {
+   "week": 6,
+   "pts": 17.02,
+   "opp": "TB"
+  },
+  {
+   "week": 7,
+   "pts": 13.08,
+   "opp": "NO"
+  },
+  {
+   "week": 8,
+   "pts": 5.88,
+   "opp": "CLE"
+  },
+  {
+   "week": 10,
+   "pts": 15.62,
+   "opp": "CIN"
+  },
+  {
+   "week": 11,
+   "pts": 15.98,
+   "opp": "PHI"
+  }
+ ],
+ "EXT-2991662": [
+  {
+   "week": 1,
+   "pts": 7.1,
+   "opp": "SEA"
+  },
+  {
+   "week": 2,
+   "pts": 2.8,
+   "opp": "PIT"
+  },
+  {
+   "week": 3,
+   "pts": 11.7,
+   "opp": "JAX"
+  },
+  {
+   "week": 4,
+   "pts": 6.8,
+   "opp": "BUF"
+  },
+  {
+   "week": 9,
+   "pts": 11.1,
+   "opp": "GB"
+  },
+  {
+   "week": 10,
    "pts": 7.3,
-   "opp": "LV"
-  },
-  {
-   "week": 9,
-   "pts": 3.3,
-   "opp": "WSH"
-  },
-  {
-   "week": 10,
-   "pts": 2.1,
-   "opp": "ARI"
+   "opp": "DET"
   },
   {
    "week": 12,
-   "pts": 0.9,
-   "opp": "GB"
-  }
- ],
- "EXT-4569382": [
-  {
-   "week": 1,
-   "pts": 1.3,
-   "opp": "SF"
-  },
-  {
-   "week": 4,
-   "pts": 0.9,
-   "opp": "PHI"
-  },
-  {
-   "week": 8,
-   "pts": 0,
+   "pts": 10.7,
    "opp": "LAC"
-  }
- ],
- "EXT-2573401": [
-  {
-   "week": 1,
-   "pts": 0.2,
-   "opp": "SF"
   },
   {
-   "week": 3,
-   "pts": 16.2,
-   "opp": "DEN"
-  },
-  {
-   "week": 4,
-   "pts": 9.2,
-   "opp": "PHI"
-  },
-  {
-   "week": 5,
-   "pts": 10.8,
+   "week": 13,
+   "pts": 6.7,
    "opp": "BUF"
-  },
-  {
-   "week": 6,
-   "pts": 2.2,
-   "opp": "ARI"
-  },
-  {
-   "week": 7,
-   "pts": 2.4,
-   "opp": "LV"
-  },
-  {
-   "week": 8,
-   "pts": 1.9,
-   "opp": "LAC"
-  },
-  {
-   "week": 9,
-   "pts": 1.8,
-   "opp": "WSH"
-  },
-  {
-   "week": 10,
-   "pts": 9.2,
-   "opp": "ARI"
-  },
-  {
-   "week": 12,
-   "pts": 1.9,
-   "opp": "GB"
-  }
- ],
- "EXT-4570037": [
-  {
-   "week": 1,
-   "pts": 0,
-   "opp": "SF"
-  },
-  {
-   "week": 2,
-   "pts": 14.4,
-   "opp": "NYG"
-  },
-  {
-   "week": 3,
-   "pts": 1.4,
-   "opp": "DEN"
-  }
- ],
- "EXT-4710855": [
-  {
-   "week": 1,
-   "pts": 0,
-   "opp": "SF"
-  },
-  {
-   "week": 2,
-   "pts": 1.7,
-   "opp": "NYG"
-  },
-  {
-   "week": 3,
-   "pts": 17.3,
-   "opp": "DEN"
-  },
-  {
-   "week": 4,
-   "pts": 1.2,
-   "opp": "PHI"
-  },
-  {
-   "week": 6,
-   "pts": 2.5,
-   "opp": "ARI"
-  },
-  {
-   "week": 7,
-   "pts": 2,
-   "opp": "LV"
-  },
-  {
-   "week": 8,
-   "pts": 0,
-   "opp": "LAC"
-  },
-  {
-   "week": 9,
-   "pts": 3,
-   "opp": "WSH"
-  },
-  {
-   "week": 10,
-   "pts": 9.6,
-   "opp": "ARI"
-  },
-  {
-   "week": 12,
-   "pts": 8.9,
-   "opp": "GB"
   }
  ],
  "EXT-4569987": [
@@ -2432,58 +1996,11 @@ window.MFFL_HISTORY_EXTENDED = {
    "week": 12,
    "pts": 5.1,
    "opp": "DEN"
-  }
- ],
- "EXT-8439": [
-  {
-   "week": 1,
-   "pts": 12.54,
-   "opp": "ATL"
   },
   {
-   "week": 2,
-   "pts": 4.98,
-   "opp": "NE"
-  },
-  {
-   "week": 3,
-   "pts": 23.68,
-   "opp": "CIN"
-  },
-  {
-   "week": 4,
-   "pts": 23.96,
-   "opp": "CLE"
-  },
-  {
-   "week": 5,
-   "pts": 22,
-   "opp": "IND"
-  },
-  {
-   "week": 6,
-   "pts": 17.02,
-   "opp": "TB"
-  },
-  {
-   "week": 7,
-   "pts": 13.08,
-   "opp": "NO"
-  },
-  {
-   "week": 8,
-   "pts": 5.88,
-   "opp": "CLE"
-  },
-  {
-   "week": 10,
-   "pts": 15.62,
-   "opp": "CIN"
-  },
-  {
-   "week": 11,
-   "pts": 15.98,
-   "opp": "PHI"
+   "week": 13,
+   "pts": 10.2,
+   "opp": "HOU"
   }
  ],
  "EXT-4038815": [
@@ -2526,6 +2043,100 @@ window.MFFL_HISTORY_EXTENDED = {
    "week": 12,
    "pts": 5.9,
    "opp": "DEN"
+  },
+  {
+   "week": 13,
+   "pts": -0.2,
+   "opp": "HOU"
+  }
+ ],
+ "EXT-3046439": [
+  {
+   "week": 1,
+   "pts": 4.1,
+   "opp": "SEA"
+  },
+  {
+   "week": 2,
+   "pts": 5.5,
+   "opp": "PIT"
+  },
+  {
+   "week": 3,
+   "pts": 1,
+   "opp": "JAX"
+  },
+  {
+   "week": 4,
+   "pts": 8.7,
+   "opp": "BUF"
+  },
+  {
+   "week": 5,
+   "pts": 11.9,
+   "opp": "LV"
+  },
+  {
+   "week": 6,
+   "pts": 12.8,
+   "opp": "NYJ"
+  },
+  {
+   "week": 7,
+   "pts": 10.6,
+   "opp": "CHI"
+  },
+  {
+   "week": 8,
+   "pts": 4.5,
+   "opp": "MIA"
+  },
+  {
+   "week": 9,
+   "pts": 5,
+   "opp": "GB"
+  },
+  {
+   "week": 10,
+   "pts": 3.2,
+   "opp": "DET"
+  },
+  {
+   "week": 12,
+   "pts": 6.3,
+   "opp": "LAC"
+  },
+  {
+   "week": 13,
+   "pts": 10.3,
+   "opp": "BUF"
+  }
+ ],
+ "EXT-4035687": [
+  {
+   "week": 1,
+   "pts": 7.3,
+   "opp": "ATL"
+  },
+  {
+   "week": 3,
+   "pts": 2.6,
+   "opp": "CIN"
+  },
+  {
+   "week": 4,
+   "pts": 2.5,
+   "opp": "CLE"
+  },
+  {
+   "week": 12,
+   "pts": 1.2,
+   "opp": "DEN"
+  },
+  {
+   "week": 13,
+   "pts": 3.9,
+   "opp": "HOU"
   }
  ],
  "EXT-4361411": [
@@ -2583,6 +2194,53 @@ window.MFFL_HISTORY_EXTENDED = {
    "week": 12,
    "pts": 0.6,
    "opp": "DEN"
+  },
+  {
+   "week": 13,
+   "pts": 10.8,
+   "opp": "HOU"
+  }
+ ],
+ "EXT-4431492": [
+  {
+   "week": 1,
+   "pts": 4.1,
+   "opp": "ATL"
+  },
+  {
+   "week": 2,
+   "pts": 5.3,
+   "opp": "NE"
+  },
+  {
+   "week": 3,
+   "pts": 13.5,
+   "opp": "CIN"
+  },
+  {
+   "week": 4,
+   "pts": 14.9,
+   "opp": "CLE"
+  },
+  {
+   "week": 5,
+   "pts": 0,
+   "opp": "IND"
+  },
+  {
+   "week": 11,
+   "pts": 5.8,
+   "opp": "PHI"
+  },
+  {
+   "week": 12,
+   "pts": 4.2,
+   "opp": "DEN"
+  },
+  {
+   "week": 13,
+   "pts": 3.6,
+   "opp": "HOU"
   }
  ],
  "EXT-4047650": [
@@ -2640,159 +2298,125 @@ window.MFFL_HISTORY_EXTENDED = {
    "week": 12,
    "pts": 11.1,
    "opp": "DEN"
+  },
+  {
+   "week": 13,
+   "pts": 7.9,
+   "opp": "HOU"
   }
  ],
- "EXT-4035687": [
+ "EXT-4882093": [
   {
    "week": 1,
-   "pts": 7.3,
-   "opp": "ATL"
-  },
-  {
-   "week": 3,
-   "pts": 2.6,
-   "opp": "CIN"
-  },
-  {
-   "week": 4,
-   "pts": 2.5,
+   "pts": 9.3,
    "opp": "CLE"
   },
   {
-   "week": 12,
-   "pts": 1.2,
+   "week": 2,
+   "pts": 13.2,
    "opp": "DEN"
-  }
- ],
- "EXT-4431492": [
-  {
-   "week": 1,
-   "pts": 4.1,
-   "opp": "ATL"
   },
   {
-   "week": 2,
-   "pts": 5.3,
+   "week": 3,
+   "pts": 16,
    "opp": "NE"
   },
   {
-   "week": 3,
-   "pts": 13.5,
+   "week": 4,
+   "pts": 10.1,
    "opp": "CIN"
   },
   {
-   "week": 4,
-   "pts": 14.9,
-   "opp": "CLE"
-  },
-  {
    "week": 5,
-   "pts": 0,
-   "opp": "IND"
-  },
-  {
-   "week": 11,
-   "pts": 5.8,
+   "pts": 10.6,
    "opp": "PHI"
   },
   {
-   "week": 12,
-   "pts": 4.2,
-   "opp": "DEN"
-  }
- ],
- "EXT-4432577": [
-  {
-   "week": 1,
-   "pts": 16.46,
-   "opp": "BUF"
-  },
-  {
-   "week": 2,
-   "pts": 20.02,
-   "opp": "CIN"
-  },
-  {
-   "week": 3,
-   "pts": 11.68,
-   "opp": "IND"
-  },
-  {
-   "week": 4,
-   "pts": 26.08,
-   "opp": "DAL"
-  },
-  {
-   "week": 5,
-   "pts": 20.94,
-   "opp": "TEN"
-  },
-  {
    "week": 6,
-   "pts": 26.98,
-   "opp": "JAX"
+   "pts": 22.7,
+   "opp": "HOU"
   },
   {
-   "week": 7,
-   "pts": 16.52,
-   "opp": "NYG"
+   "week": 8,
+   "pts": 31.9,
+   "opp": "IND"
   },
   {
    "week": 9,
-   "pts": 39.36,
-   "opp": "LAC"
+   "pts": 8.9,
+   "opp": "BAL"
   },
   {
    "week": 10,
-   "pts": 21.44,
-   "opp": "CLE"
-  },
-  {
-   "week": 11,
-   "pts": 21.46,
-   "opp": "IND"
-  },
-  {
-   "week": 12,
-   "pts": 27.54,
-   "opp": "BAL"
-  }
- ],
- "EXT-4035538": [
-  {
-   "week": 1,
-   "pts": 27.4,
-   "opp": "BUF"
-  },
-  {
-   "week": 2,
-   "pts": 3.4,
-   "opp": "CIN"
-  },
-  {
-   "week": 3,
-   "pts": 5.8,
-   "opp": "IND"
-  },
-  {
-   "week": 4,
-   "pts": 4.3,
-   "opp": "DAL"
-  },
-  {
-   "week": 5,
-   "pts": 1.1,
+   "pts": 18.8,
    "opp": "TEN"
   },
   {
    "week": 11,
-   "pts": 16.9,
+   "pts": 6.8,
+   "opp": "NYG"
+  }
+ ],
+ "EXT-4360310": [
+  {
+   "week": 1,
+   "pts": 26.1,
+   "opp": "CLE"
+  },
+  {
+   "week": 2,
+   "pts": 7.16,
+   "opp": "DEN"
+  },
+  {
+   "week": 3,
+   "pts": 20.78,
+   "opp": "NE"
+  },
+  {
+   "week": 4,
+   "pts": 13.08,
+   "opp": "CIN"
+  },
+  {
+   "week": 5,
+   "pts": 25.74,
+   "opp": "PHI"
+  },
+  {
+   "week": 6,
+   "pts": 31.34,
+   "opp": "HOU"
+  },
+  {
+   "week": 8,
+   "pts": 19.4,
    "opp": "IND"
   },
   {
-   "week": 12,
-   "pts": 5.9,
+   "week": 9,
+   "pts": 13.58,
    "opp": "BAL"
+  },
+  {
+   "week": 10,
+   "pts": 30.78,
+   "opp": "TEN"
+  },
+  {
+   "week": 11,
+   "pts": 17.74,
+   "opp": "NYG"
+  },
+  {
+   "week": 12,
+   "pts": 16.42,
+   "opp": "TEN"
+  },
+  {
+   "week": 13,
+   "pts": 13.56,
+   "opp": "CHI"
   }
  ],
  "EXT-4430802": [
@@ -2845,1430 +2469,1944 @@ window.MFFL_HISTORY_EXTENDED = {
    "week": 11,
    "pts": 3.7,
    "opp": "PHI"
+  },
+  {
+   "week": 13,
+   "pts": 5.9,
+   "opp": "HOU"
   }
  ],
- "EXT-4258173": [
+ "EXT-2576336": [
   {
    "week": 1,
-   "pts": 17.7,
-   "opp": "BUF"
-  },
-  {
-   "week": 4,
-   "pts": 30.3,
-   "opp": "DAL"
-  },
-  {
-   "week": 5,
-   "pts": 8.1,
-   "opp": "TEN"
-  },
-  {
-   "week": 6,
-   "pts": 9.4,
-   "opp": "JAX"
-  },
-  {
-   "week": 7,
-   "pts": 1.6,
-   "opp": "NYG"
-  },
-  {
-   "week": 9,
-   "pts": 13.5,
-   "opp": "LAC"
-  },
-  {
-   "week": 10,
-   "pts": 19.9,
+   "pts": 3.7,
    "opp": "CLE"
   },
   {
-   "week": 11,
-   "pts": 13.3,
-   "opp": "IND"
-  },
-  {
-   "week": 12,
-   "pts": 16.2,
-   "opp": "BAL"
-  }
- ],
- "EXT-4429059": [
-  {
-   "week": 1,
-   "pts": 4.5,
-   "opp": "BUF"
-  },
-  {
    "week": 2,
-   "pts": 6,
-   "opp": "CIN"
-  },
-  {
-   "week": 3,
-   "pts": 8.6,
-   "opp": "IND"
-  },
-  {
-   "week": 4,
-   "pts": 8.2,
-   "opp": "DAL"
-  },
-  {
-   "week": 5,
-   "pts": 10.5,
-   "opp": "TEN"
-  },
-  {
-   "week": 6,
-   "pts": 9.1,
-   "opp": "JAX"
-  },
-  {
-   "week": 7,
-   "pts": 8.6,
-   "opp": "NYG"
-  },
-  {
-   "week": 9,
-   "pts": 7.9,
-   "opp": "LAC"
-  },
-  {
-   "week": 10,
-   "pts": 7,
-   "opp": "CLE"
-  },
-  {
-   "week": 12,
-   "pts": 6.8,
-   "opp": "BAL"
-  }
- ],
- "EXT-4586312": [
-  {
-   "week": 1,
-   "pts": 6.3,
-   "opp": "BUF"
-  },
-  {
-   "week": 2,
-   "pts": 4.9,
-   "opp": "CIN"
-  },
-  {
-   "week": 3,
-   "pts": 3.5,
-   "opp": "IND"
-  },
-  {
-   "week": 4,
-   "pts": 10.4,
-   "opp": "DAL"
-  },
-  {
-   "week": 5,
-   "pts": 12.7,
-   "opp": "TEN"
-  },
-  {
-   "week": 6,
-   "pts": 21.7,
-   "opp": "JAX"
-  },
-  {
-   "week": 7,
-   "pts": 0.7,
-   "opp": "NYG"
-  }
- ],
- "EXT-3117256": [
-  {
-   "week": 1,
-   "pts": 5.5,
-   "opp": "BUF"
-  },
-  {
-   "week": 2,
-   "pts": 23,
-   "opp": "CIN"
-  },
-  {
-   "week": 3,
-   "pts": 4.5,
-   "opp": "IND"
-  },
-  {
-   "week": 4,
-   "pts": 1.9,
-   "opp": "DAL"
-  },
-  {
-   "week": 5,
-   "pts": 4.5,
-   "opp": "TEN"
-  },
-  {
-   "week": 6,
-   "pts": 5.3,
-   "opp": "JAX"
-  },
-  {
-   "week": 7,
-   "pts": 7,
-   "opp": "NYG"
-  },
-  {
-   "week": 9,
-   "pts": 5.2,
-   "opp": "LAC"
-  },
-  {
-   "week": 10,
-   "pts": 7.6,
-   "opp": "CLE"
-  },
-  {
-   "week": 11,
-   "pts": 1.6,
-   "opp": "IND"
-  },
-  {
-   "week": 12,
-   "pts": 10.1,
-   "opp": "BAL"
-  }
- ],
- "EXT-4686422": [
-  {
-   "week": 1,
-   "pts": 4.7,
-   "opp": "BUF"
-  },
-  {
-   "week": 2,
-   "pts": 5.2,
-   "opp": "CIN"
-  },
-  {
-   "week": 3,
-   "pts": 7,
-   "opp": "IND"
-  },
-  {
-   "week": 4,
-   "pts": 6.1,
-   "opp": "DAL"
-  },
-  {
-   "week": 5,
-   "pts": 8.5,
-   "opp": "TEN"
-  },
-  {
-   "week": 6,
-   "pts": 2,
-   "opp": "JAX"
-  },
-  {
-   "week": 7,
-   "pts": 10.4,
-   "opp": "NYG"
-  },
-  {
-   "week": 9,
-   "pts": 10.4,
-   "opp": "LAC"
-  },
-  {
-   "week": 10,
-   "pts": 13.8,
-   "opp": "CLE"
-  },
-  {
-   "week": 11,
-   "pts": 2.3,
-   "opp": "IND"
-  },
-  {
-   "week": 12,
-   "pts": 1.6,
-   "opp": "BAL"
-  }
- ],
- "EXT-4429022": [
-  {
-   "week": 1,
-   "pts": 2.6,
-   "opp": "BUF"
-  },
-  {
-   "week": 2,
-   "pts": 5.2,
-   "opp": "CIN"
-  },
-  {
-   "week": 3,
-   "pts": 3.1,
-   "opp": "IND"
-  },
-  {
-   "week": 4,
-   "pts": 5.1,
-   "opp": "DAL"
-  },
-  {
-   "week": 5,
-   "pts": 5.3,
-   "opp": "TEN"
-  },
-  {
-   "week": 6,
-   "pts": 2.6,
-   "opp": "JAX"
-  },
-  {
-   "week": 7,
-   "pts": 3,
-   "opp": "NYG"
-  },
-  {
-   "week": 9,
-   "pts": 29.5,
-   "opp": "LAC"
-  },
-  {
-   "week": 10,
-   "pts": 0,
-   "opp": "CLE"
-  },
-  {
-   "week": 11,
-   "pts": 11,
-   "opp": "IND"
-  }
- ],
- "EXT-4430681": [
-  {
-   "week": 1,
-   "pts": 1.7,
-   "opp": "BUF"
-  },
-  {
-   "week": 2,
-   "pts": 4.3,
-   "opp": "CIN"
-  },
-  {
-   "week": 3,
-   "pts": 2.5,
-   "opp": "IND"
-  }
- ],
- "EXT-3843945": [
-  {
-   "week": 1,
-   "pts": 2.5,
-   "opp": "BUF"
-  },
-  {
-   "week": 2,
-   "pts": 4.4,
-   "opp": "CIN"
-  },
-  {
-   "week": 3,
-   "pts": 7.7,
-   "opp": "IND"
-  },
-  {
-   "week": 4,
-   "pts": 0.6,
-   "opp": "DAL"
-  },
-  {
-   "week": 5,
    "pts": 1.8,
-   "opp": "TEN"
+   "opp": "DEN"
   },
   {
-   "week": 6,
-   "pts": 13.7,
-   "opp": "JAX"
+   "week": 3,
+   "pts": 0.2,
+   "opp": "NE"
   },
   {
-   "week": 11,
+   "week": 8,
    "pts": 1.3,
    "opp": "IND"
-  }
- ],
- "EXT-4695705": [
-  {
-   "week": 1,
-   "pts": 2.1,
-   "opp": "BUF"
-  },
-  {
-   "week": 11,
-   "pts": 10.4,
-   "opp": "IND"
-  },
-  {
-   "week": 12,
-   "pts": 3.4,
-   "opp": "BAL"
-  }
- ],
- "EXT-2577417": [
-  {
-   "week": 1,
-   "pts": 15.4,
-   "opp": "NYG"
-  },
-  {
-   "week": 2,
-   "pts": 29.76,
-   "opp": "WSH"
-  },
-  {
-   "week": 3,
-   "pts": 18.94,
-   "opp": "BAL"
-  },
-  {
-   "week": 4,
-   "pts": 21.1,
-   "opp": "HOU"
-  },
-  {
-   "week": 5,
-   "pts": 17.64,
-   "opp": "TB"
-  },
-  {
-   "week": 6,
-   "pts": 13.02,
-   "opp": "GB"
-  },
-  {
-   "week": 7,
-   "pts": 23.28,
-   "opp": "PHI"
-  },
-  {
-   "week": 8,
-   "pts": 19.8,
-   "opp": "ARI"
-  },
-  {
-   "week": 9,
-   "pts": 22.5,
-   "opp": "IND"
-  },
-  {
-   "week": 10,
-   "pts": 38.42,
-   "opp": "SF"
-  },
-  {
-   "week": 11,
-   "pts": 38.9,
-   "opp": "TEN"
-  },
-  {
-   "week": 12,
-   "pts": 26.54,
-   "opp": "PHI"
-  }
- ],
- "EXT-4426496": [
-  {
-   "week": 1,
-   "pts": 0.3,
-   "opp": "BUF"
-  },
-  {
-   "week": 4,
-   "pts": 2.5,
-   "opp": "DAL"
-  },
-  {
-   "week": 6,
-   "pts": 0.5,
-   "opp": "JAX"
-  },
-  {
-   "week": 7,
-   "pts": 2.4,
-   "opp": "NYG"
-  }
- ],
- "EXT-4361579": [
-  {
-   "week": 1,
-   "pts": 21.7,
-   "opp": "NYG"
-  },
-  {
-   "week": 2,
-   "pts": 6.5,
-   "opp": "WSH"
-  },
-  {
-   "week": 3,
-   "pts": 17.3,
-   "opp": "BAL"
-  },
-  {
-   "week": 4,
-   "pts": 28.8,
-   "opp": "HOU"
-  },
-  {
-   "week": 5,
-   "pts": 13.2,
-   "opp": "TB"
-  },
-  {
-   "week": 6,
-   "pts": 12,
-   "opp": "GB"
-  },
-  {
-   "week": 7,
-   "pts": 24.5,
-   "opp": "PHI"
-  },
-  {
-   "week": 8,
-   "pts": 6.2,
-   "opp": "ARI"
-  },
-  {
-   "week": 9,
-   "pts": 23.4,
-   "opp": "IND"
-  },
-  {
-   "week": 10,
-   "pts": 7.2,
-   "opp": "SF"
-  },
-  {
-   "week": 11,
-   "pts": 22.6,
-   "opp": "TEN"
-  },
-  {
-   "week": 12,
-   "pts": 34.8,
-   "opp": "PHI"
-  }
- ],
- "EXT-4383396": [
-  {
-   "week": 1,
-   "pts": 0.7,
-   "opp": "NYG"
-  },
-  {
-   "week": 2,
-   "pts": 0.1,
-   "opp": "WSH"
-  },
-  {
-   "week": 4,
-   "pts": 0.7,
-   "opp": "HOU"
-  },
-  {
-   "week": 5,
-   "pts": 0.5,
-   "opp": "TB"
-  },
-  {
-   "week": 6,
-   "pts": 2.4,
-   "opp": "GB"
-  },
-  {
-   "week": 7,
-   "pts": 0.3,
-   "opp": "PHI"
-  },
-  {
-   "week": 10,
-   "pts": 2,
-   "opp": "SF"
-  },
-  {
-   "week": 12,
-   "pts": 0.8,
-   "opp": "PHI"
-  }
- ],
- "EXT-4241389": [
-  {
-   "week": 1,
-   "pts": 12.9,
-   "opp": "NYG"
-  },
-  {
-   "week": 2,
-   "pts": 34.3,
-   "opp": "WSH"
-  },
-  {
-   "week": 3,
-   "pts": 19.7,
-   "opp": "BAL"
-  },
-  {
-   "week": 4,
-   "pts": 35.8,
-   "opp": "HOU"
-  },
-  {
-   "week": 5,
-   "pts": 1.9,
-   "opp": "TB"
-  },
-  {
-   "week": 6,
-   "pts": 11.5,
-   "opp": "GB"
-  },
-  {
-   "week": 7,
-   "pts": 21.9,
-   "opp": "PHI"
-  },
-  {
-   "week": 8,
-   "pts": 9.3,
-   "opp": "ARI"
-  },
-  {
-   "week": 9,
-   "pts": 31.5,
-   "opp": "IND"
-  },
-  {
-   "week": 10,
-   "pts": 16.7,
-   "opp": "SF"
-  },
-  {
-   "week": 11,
-   "pts": 27.7,
-   "opp": "TEN"
-  },
-  {
-   "week": 12,
-   "pts": 19.9,
-   "opp": "PHI"
-  }
- ],
- "EXT-4362478": [
-  {
-   "week": 1,
-   "pts": 0.7,
-   "opp": "NYG"
-  },
-  {
-   "week": 2,
-   "pts": 0.8,
-   "opp": "WSH"
-  },
-  {
-   "week": 9,
-   "pts": 2.9,
-   "opp": "LAC"
-  },
-  {
-   "week": 10,
-   "pts": 2,
-   "opp": "CLE"
-  },
-  {
-   "week": 11,
-   "pts": 3.9,
-   "opp": "IND"
-  }
- ],
- "EXT-4426354": [
-  {
-   "week": 1,
-   "pts": 4.3,
-   "opp": "NYG"
-  },
-  {
-   "week": 2,
-   "pts": 7,
-   "opp": "WSH"
-  },
-  {
-   "week": 3,
-   "pts": 11.7,
-   "opp": "BAL"
-  },
-  {
-   "week": 4,
-   "pts": 8.5,
-   "opp": "HOU"
-  },
-  {
-   "week": 5,
-   "pts": 26.5,
-   "opp": "TB"
-  },
-  {
-   "week": 6,
-   "pts": 10.3,
-   "opp": "GB"
-  },
-  {
-   "week": 7,
-   "pts": 13.7,
-   "opp": "PHI"
-  },
-  {
-   "week": 8,
-   "pts": 5.8,
-   "opp": "ARI"
-  },
-  {
-   "week": 10,
-   "pts": 41,
-   "opp": "SF"
-  },
-  {
-   "week": 11,
-   "pts": 23.3,
-   "opp": "TEN"
-  },
-  {
-   "week": 12,
-   "pts": 9.2,
-   "opp": "PHI"
-  }
- ],
- "EXT-5083754": [
-  {
-   "week": 1,
-   "pts": 3.2,
-   "opp": "NYG"
-  },
-  {
-   "week": 2,
-   "pts": 4.8,
-   "opp": "WSH"
-  },
-  {
-   "week": 3,
-   "pts": 3.2,
-   "opp": "BAL"
-  },
-  {
-   "week": 4,
-   "pts": 5.7,
-   "opp": "HOU"
-  },
-  {
-   "week": 5,
-   "pts": 10.5,
-   "opp": "TB"
-  },
-  {
-   "week": 6,
-   "pts": 13.5,
-   "opp": "GB"
-  },
-  {
-   "week": 7,
-   "pts": 9,
-   "opp": "PHI"
-  },
-  {
-   "week": 8,
-   "pts": 11.6,
-   "opp": "ARI"
-  },
-  {
-   "week": 9,
-   "pts": 6.3,
-   "opp": "IND"
-  },
-  {
-   "week": 10,
-   "pts": 16.1,
-   "opp": "SF"
-  },
-  {
-   "week": 11,
-   "pts": 1.6,
-   "opp": "TEN"
-  }
- ],
- "EXT-4360967": [
-  {
-   "week": 1,
-   "pts": 2.4,
-   "opp": "NYG"
-  },
-  {
-   "week": 3,
-   "pts": 2.4,
-   "opp": "BAL"
-  },
-  {
-   "week": 4,
-   "pts": 0,
-   "opp": "HOU"
-  },
-  {
-   "week": 5,
-   "pts": 0,
-   "opp": "TB"
-  },
-  {
-   "week": 6,
-   "pts": 5.5,
-   "opp": "GB"
-  },
-  {
-   "week": 7,
-   "pts": 2.1,
-   "opp": "PHI"
-  },
-  {
-   "week": 8,
-   "pts": 5.1,
-   "opp": "ARI"
   },
   {
    "week": 9,
    "pts": 3,
-   "opp": "IND"
+   "opp": "BAL"
   },
   {
-   "week": 10,
-   "pts": 3.1,
-   "opp": "SF"
-  },
-  {
-   "week": 11,
+   "week": 12,
    "pts": 7.5,
    "opp": "TEN"
   },
   {
-   "week": 12,
-   "pts": 2,
-   "opp": "PHI"
+   "week": 13,
+   "pts": 7.9,
+   "opp": "CHI"
   }
  ],
- "EXT-4372096": [
+ "EXT-4362619": [
   {
    "week": 1,
-   "pts": 1.7,
-   "opp": "NYG"
+   "pts": 2.3,
+   "opp": "CLE"
+  },
+  {
+   "week": 2,
+   "pts": 1.3,
+   "opp": "DEN"
   },
   {
    "week": 3,
-   "pts": 1.4,
-   "opp": "BAL"
-  },
-  {
-   "week": 5,
-   "pts": 1.4,
-   "opp": "TB"
-  },
-  {
-   "week": 10,
-   "pts": 1.7,
-   "opp": "SF"
-  },
-  {
-   "week": 11,
-   "pts": 1.1,
-   "opp": "TEN"
-  }
- ],
- "EXT-4426485": [
-  {
-   "week": 1,
-   "pts": 1.5,
-   "opp": "NYG"
+   "pts": 9.7,
+   "opp": "NE"
   },
   {
    "week": 4,
-   "pts": 0,
-   "opp": "HOU"
+   "pts": 9.5,
+   "opp": "CIN"
   },
   {
    "week": 5,
-   "pts": 3,
-   "opp": "TB"
-  },
-  {
-   "week": 7,
-   "pts": 0,
+   "pts": 1.6,
    "opp": "PHI"
   },
   {
+   "week": 6,
+   "pts": 5.5,
+   "opp": "HOU"
+  },
+  {
    "week": 8,
-   "pts": 0,
-   "opp": "ARI"
+   "pts": 12.3,
+   "opp": "IND"
   },
   {
    "week": 9,
-   "pts": 2.8,
-   "opp": "IND"
+   "pts": 10.2,
+   "opp": "BAL"
+  },
+  {
+   "week": 10,
+   "pts": 0.5,
+   "opp": "TEN"
+  },
+  {
+   "week": 11,
+   "pts": 4.6,
+   "opp": "NYG"
+  },
+  {
+   "week": 12,
+   "pts": 21.8,
+   "opp": "TEN"
+  },
+  {
+   "week": 13,
+   "pts": 2.7,
+   "opp": "CHI"
   }
  ],
- "EXT-4242355": [
+ "EXT-4685415": [
   {
    "week": 1,
    "pts": 1.6,
-   "opp": "NYG"
+   "opp": "CLE"
   },
   {
-   "week": 2,
-   "pts": 18.3,
-   "opp": "WSH"
+   "week": 5,
+   "pts": 1.4,
+   "opp": "PHI"
   },
   {
-   "week": 3,
-   "pts": 7.8,
-   "opp": "BAL"
-  },
-  {
-   "week": 4,
-   "pts": 2.6,
+   "week": 6,
+   "pts": 13.9,
    "opp": "HOU"
   },
   {
-   "week": 5,
-   "pts": 3.4,
-   "opp": "TB"
-  },
-  {
-   "week": 6,
-   "pts": 2.3,
-   "opp": "GB"
-  },
-  {
-   "week": 7,
-   "pts": 0,
-   "opp": "PHI"
+   "week": 8,
+   "pts": 0.5,
+   "opp": "IND"
   },
   {
    "week": 9,
-   "pts": 9.1,
-   "opp": "IND"
-  }
- ],
- "EXT-3676833": [
-  {
-   "week": 1,
-   "pts": 1.3,
-   "opp": "NYG"
-  },
-  {
-   "week": 2,
-   "pts": 0.1,
-   "opp": "WSH"
-  },
-  {
-   "week": 3,
-   "pts": 8.3,
+   "pts": -1.6,
    "opp": "BAL"
   },
   {
-   "week": 5,
-   "pts": 1.2,
-   "opp": "TB"
-  },
-  {
    "week": 10,
-   "pts": 2.4,
-   "opp": "SF"
-  },
-  {
-   "week": 11,
-   "pts": 10.1,
+   "pts": 2.9,
    "opp": "TEN"
   },
   {
-   "week": 12,
-   "pts": 10.6,
-   "opp": "PHI"
-  }
- ],
- "EXT-3139477": [
-  {
-   "week": 1,
-   "pts": 22.66,
-   "opp": "DEN"
-  },
-  {
-   "week": 2,
-   "pts": 31.98,
-   "opp": "IND"
-  },
-  {
-   "week": 3,
-   "pts": 16.94,
-   "opp": "MIA"
-  },
-  {
-   "week": 4,
-   "pts": 17,
-   "opp": "LV"
-  },
-  {
-   "week": 6,
-   "pts": 11.48,
-   "opp": "LAC"
-  },
-  {
-   "week": 7,
-   "pts": 7,
-   "opp": "SEA"
-  },
-  {
-   "week": 8,
-   "pts": 28.44,
-   "opp": "DEN"
-  },
-  {
-   "week": 9,
-   "pts": 16.48,
-   "opp": "NYJ"
-  },
-  {
-   "week": 10,
-   "pts": 38.42,
-   "opp": "ATL"
-  },
-  {
    "week": 11,
-   "pts": 27.96,
-   "opp": "ARI"
-  },
-  {
-   "week": 12,
-   "pts": 7.16,
-   "opp": "BUF"
-  }
- ],
- "EXT-4567048": [
-  {
-   "week": 1,
-   "pts": 35.6,
-   "opp": "DEN"
-  },
-  {
-   "week": 2,
-   "pts": 23.8,
-   "opp": "IND"
-  },
-  {
-   "week": 3,
-   "pts": 20.3,
-   "opp": "MIA"
-  },
-  {
-   "week": 4,
-   "pts": 33.4,
-   "opp": "LV"
-  },
-  {
-   "week": 6,
-   "pts": 29.9,
-   "opp": "LAC"
-  },
-  {
-   "week": 7,
-   "pts": 7.7,
-   "opp": "SEA"
-  },
-  {
-   "week": 8,
-   "pts": 10.4,
-   "opp": "DEN"
-  },
-  {
-   "week": 9,
-   "pts": 37.3,
-   "opp": "NYJ"
-  }
- ],
- "EXT-4832955": [
-  {
-   "week": 1,
-   "pts": 7.8,
-   "opp": "DEN"
-  },
-  {
-   "week": 2,
-   "pts": 4.5,
-   "opp": "IND"
-  },
-  {
-   "week": 3,
    "pts": 1.7,
-   "opp": "MIA"
-  },
-  {
-   "week": 4,
-   "pts": 1.5,
-   "opp": "LV"
-  },
-  {
-   "week": 6,
-   "pts": 3.4,
-   "opp": "LAC"
-  },
-  {
-   "week": 7,
-   "pts": 2.7,
-   "opp": "SEA"
-  },
-  {
-   "week": 8,
-   "pts": 25.8,
-   "opp": "DEN"
-  },
-  {
-   "week": 9,
-   "pts": 9.4,
-   "opp": "NYJ"
-  },
-  {
-   "week": 10,
-   "pts": 35.1,
-   "opp": "ATL"
-  },
-  {
-   "week": 11,
-   "pts": 25.3,
-   "opp": "ARI"
+   "opp": "NYG"
   },
   {
    "week": 12,
-   "pts": 17.6,
-   "opp": "BUF"
+   "pts": 4.8,
+   "opp": "TEN"
+  },
+  {
+   "week": 13,
+   "pts": 0,
+   "opp": "CHI"
   }
  ],
- "EXT-15847": [
+ "EXT-3916433": [
   {
    "week": 1,
-   "pts": 8.6,
-   "opp": "DEN"
+   "pts": 11.2,
+   "opp": "CLE"
   },
   {
    "week": 2,
-   "pts": 23.6,
-   "opp": "IND"
-  },
-  {
-   "week": 3,
-   "pts": 12.9,
-   "opp": "MIA"
-  },
-  {
-   "week": 4,
-   "pts": 2.5,
-   "opp": "LV"
-  },
-  {
-   "week": 6,
-   "pts": 7.3,
-   "opp": "LAC"
-  },
-  {
-   "week": 7,
-   "pts": 6.4,
-   "opp": "SEA"
-  },
-  {
-   "week": 8,
-   "pts": 9.2,
-   "opp": "DEN"
-  },
-  {
-   "week": 9,
-   "pts": 15.3,
-   "opp": "NYJ"
-  },
-  {
-   "week": 10,
-   "pts": 4,
-   "opp": "ATL"
-  },
-  {
-   "week": 11,
-   "pts": 22.4,
-   "opp": "ARI"
-  },
-  {
-   "week": 12,
-   "pts": 9.1,
-   "opp": "BUF"
-  }
- ],
- "EXT-4428331": [
-  {
-   "week": 1,
-   "pts": 8.9,
-   "opp": "DEN"
-  },
-  {
-   "week": 2,
-   "pts": 10.3,
-   "opp": "IND"
-  },
-  {
-   "week": 3,
-   "pts": 12.3,
-   "opp": "MIA"
-  },
-  {
-   "week": 8,
-   "pts": 14.8,
-   "opp": "DEN"
-  },
-  {
-   "week": 9,
-   "pts": 7.4,
-   "opp": "NYJ"
-  },
-  {
-   "week": 10,
-   "pts": 10.7,
-   "opp": "ATL"
-  },
-  {
-   "week": 11,
-   "pts": 8.3,
-   "opp": "ARI"
-  },
-  {
-   "week": 12,
-   "pts": 2.9,
-   "opp": "BUF"
-  }
- ],
- "EXT-4683062": [
-  {
-   "week": 1,
    "pts": 3.3,
    "opp": "DEN"
   },
   {
-   "week": 2,
-   "pts": 11,
-   "opp": "IND"
-  },
-  {
    "week": 3,
-   "pts": 3,
-   "opp": "MIA"
+   "pts": 15.9,
+   "opp": "NE"
   },
   {
    "week": 4,
-   "pts": 9,
-   "opp": "LV"
+   "pts": 4.8,
+   "opp": "CIN"
+  },
+  {
+   "week": 5,
+   "pts": 4.7,
+   "opp": "PHI"
   },
   {
    "week": 6,
    "pts": 10.8,
-   "opp": "LAC"
-  },
-  {
-   "week": 7,
-   "pts": 2.6,
-   "opp": "SEA"
+   "opp": "HOU"
   },
   {
    "week": 8,
-   "pts": 2.8,
-   "opp": "DEN"
+   "pts": 3.4,
+   "opp": "IND"
   },
   {
    "week": 9,
-   "pts": 7.8,
-   "opp": "NYJ"
+   "pts": 8.5,
+   "opp": "BAL"
   },
   {
    "week": 10,
-   "pts": 0,
-   "opp": "ATL"
+   "pts": 4.9,
+   "opp": "TEN"
   },
   {
    "week": 11,
-   "pts": 10.8,
-   "opp": "ARI"
+   "pts": 10.5,
+   "opp": "NYG"
   },
   {
    "week": 12,
-   "pts": 0,
-   "opp": "BUF"
+   "pts": 9,
+   "opp": "TEN"
+  },
+  {
+   "week": 13,
+   "pts": 12.8,
+   "opp": "CHI"
   }
  ],
- "EXT-4431196": [
+ "EXT-3059989": [
   {
    "week": 1,
-   "pts": 1.4,
+   "pts": -0.3,
+   "opp": "CLE"
+  }
+ ],
+ "EXT-4430539": [
+  {
+   "week": 1,
+   "pts": 9.3,
+   "opp": "CLE"
+  },
+  {
+   "week": 2,
+   "pts": 2.7,
    "opp": "DEN"
   },
   {
    "week": 3,
-   "pts": 0,
-   "opp": "MIA"
+   "pts": 4.7,
+   "opp": "NE"
+  },
+  {
+   "week": 4,
+   "pts": 13,
+   "opp": "CIN"
+  },
+  {
+   "week": 5,
+   "pts": 10.3,
+   "opp": "PHI"
+  },
+  {
+   "week": 6,
+   "pts": 6.9,
+   "opp": "HOU"
   },
   {
    "week": 8,
-   "pts": 1.1,
-   "opp": "DEN"
+   "pts": 6.5,
+   "opp": "IND"
   },
   {
    "week": 9,
+   "pts": 3.2,
+   "opp": "BAL"
+  },
+  {
+   "week": 10,
+   "pts": 7.9,
+   "opp": "TEN"
+  },
+  {
+   "week": 11,
+   "pts": 3.1,
+   "opp": "NYG"
+  },
+  {
+   "week": 12,
+   "pts": 8.3,
+   "opp": "TEN"
+  }
+ ],
+ "EXT-4432620": [
+  {
+   "week": 1,
+   "pts": 16.8,
+   "opp": "CLE"
+  },
+  {
+   "week": 2,
+   "pts": 13.3,
+   "opp": "DEN"
+  },
+  {
+   "week": 3,
+   "pts": 11.5,
+   "opp": "NE"
+  },
+  {
+   "week": 4,
+   "pts": 1.5,
+   "opp": "CIN"
+  },
+  {
+   "week": 5,
+   "pts": 30.4,
+   "opp": "PHI"
+  },
+  {
+   "week": 6,
+   "pts": 8.4,
+   "opp": "HOU"
+  },
+  {
+   "week": 8,
+   "pts": 3.1,
+   "opp": "IND"
+  },
+  {
+   "week": 9,
+   "pts": 13.1,
+   "opp": "BAL"
+  },
+  {
+   "week": 10,
+   "pts": 27.7,
+   "opp": "TEN"
+  },
+  {
+   "week": 11,
+   "pts": 17.3,
+   "opp": "NYG"
+  }
+ ],
+ "EXT-4879194": [
+  {
+   "week": 1,
+   "pts": 9,
+   "opp": "CLE"
+  },
+  {
+   "week": 3,
+   "pts": 7.7,
+   "opp": "NE"
+  },
+  {
+   "week": 4,
+   "pts": 5.2,
+   "opp": "CIN"
+  },
+  {
+   "week": 5,
+   "pts": 5.8,
+   "opp": "PHI"
+  },
+  {
+   "week": 8,
+   "pts": 0,
+   "opp": "IND"
+  },
+  {
+   "week": 9,
+   "pts": 1.1,
+   "opp": "BAL"
+  },
+  {
+   "week": 10,
+   "pts": 14.2,
+   "opp": "TEN"
+  },
+  {
+   "week": 11,
+   "pts": 5.9,
+   "opp": "NYG"
+  },
+  {
+   "week": 12,
+   "pts": 8.3,
+   "opp": "TEN"
+  },
+  {
+   "week": 13,
+   "pts": 2.5,
+   "opp": "CHI"
+  }
+ ],
+ "EXT-4432773": [
+  {
+   "week": 1,
+   "pts": 5.5,
+   "opp": "CLE"
+  },
+  {
+   "week": 2,
+   "pts": 5.5,
+   "opp": "DEN"
+  },
+  {
+   "week": 3,
+   "pts": 1.3,
+   "opp": "NE"
+  },
+  {
+   "week": 4,
+   "pts": 8.7,
+   "opp": "CIN"
+  },
+  {
+   "week": 5,
+   "pts": 0,
+   "opp": "PHI"
+  },
+  {
+   "week": 6,
+   "pts": 0,
+   "opp": "HOU"
+  },
+  {
+   "week": 8,
+   "pts": 7.7,
+   "opp": "IND"
+  },
+  {
+   "week": 10,
+   "pts": 4.4,
+   "opp": "TEN"
+  },
+  {
+   "week": 11,
+   "pts": 8.3,
+   "opp": "NYG"
+  },
+  {
+   "week": 12,
+   "pts": 1.2,
+   "opp": "TEN"
+  },
+  {
+   "week": 13,
+   "pts": 0,
+   "opp": "CHI"
+  }
+ ],
+ "EXT-4686248": [
+  {
+   "week": 1,
+   "pts": 1.4,
+   "opp": "CLE"
+  },
+  {
+   "week": 3,
+   "pts": 0,
+   "opp": "NE"
+  },
+  {
+   "week": 4,
+   "pts": 2,
+   "opp": "CIN"
+  },
+  {
+   "week": 5,
+   "pts": 3,
+   "opp": "PHI"
+  },
+  {
+   "week": 6,
+   "pts": 7.8,
+   "opp": "HOU"
+  },
+  {
+   "week": 8,
+   "pts": 9.6,
+   "opp": "IND"
+  },
+  {
+   "week": 9,
+   "pts": 7.1,
+   "opp": "BAL"
+  },
+  {
+   "week": 10,
+   "pts": 1.7,
+   "opp": "TEN"
+  },
+  {
+   "week": 12,
+   "pts": 0.8,
+   "opp": "TEN"
+  },
+  {
+   "week": 13,
+   "pts": 2,
+   "opp": "CHI"
+  }
+ ],
+ "EXT-4244049": [
+  {
+   "week": 1,
+   "pts": 0,
+   "opp": "CLE"
+  },
+  {
+   "week": 2,
+   "pts": 1.2,
+   "opp": "DEN"
+  }
+ ],
+ "EXT-3918298": [
+  {
+   "week": 1,
+   "pts": 38.66,
+   "opp": "HOU"
+  },
+  {
+   "week": 2,
+   "pts": 40.82,
+   "opp": "DET"
+  },
+  {
+   "week": 3,
+   "pts": 18.96,
+   "opp": "LAC"
+  },
+  {
+   "week": 4,
+   "pts": 19.52,
+   "opp": "NE"
+  },
+  {
+   "week": 5,
+   "pts": 34.5,
+   "opp": "LAR"
+  },
+  {
+   "week": 6,
+   "pts": 18.3,
+   "opp": "LV"
+  },
+  {
+   "week": 8,
+   "pts": 27.56,
+   "opp": "BAL"
+  },
+  {
+   "week": 9,
+   "pts": 13.86,
+   "opp": "MIN"
+  },
+  {
+   "week": 10,
+   "pts": 23.34,
+   "opp": "NYJ"
+  },
+  {
+   "week": 11,
+   "pts": 17.16,
+   "opp": "MIA"
+  },
+  {
+   "week": 12,
+   "pts": 5.54,
+   "opp": "KC"
+  },
+  {
+   "week": 13,
+   "pts": 22.68,
+   "opp": "NE"
+  }
+ ],
+ "EXT-4379399": [
+  {
+   "week": 1,
+   "pts": 8.4,
+   "opp": "HOU"
+  },
+  {
+   "week": 2,
+   "pts": 23.4,
+   "opp": "DET"
+  },
+  {
+   "week": 3,
+   "pts": 22.4,
+   "opp": "LAC"
+  },
+  {
+   "week": 4,
+   "pts": 15.3,
+   "opp": "NE"
+  },
+  {
+   "week": 5,
+   "pts": 25.3,
+   "opp": "LAR"
+  },
+  {
+   "week": 6,
+   "pts": 22.8,
+   "opp": "LV"
+  },
+  {
+   "week": 8,
+   "pts": 17.1,
+   "opp": "BAL"
+  },
+  {
+   "week": 9,
+   "pts": 19.7,
+   "opp": "MIN"
+  },
+  {
+   "week": 10,
+   "pts": 24.7,
+   "opp": "NYJ"
+  },
+  {
+   "week": 11,
+   "pts": 16.2,
+   "opp": "MIA"
+  },
+  {
+   "week": 12,
+   "pts": 22,
+   "opp": "KC"
+  },
+  {
+   "week": 13,
+   "pts": 13.3,
+   "opp": "NE"
+  }
+ ],
+ "EXT-4385690": [
+  {
+   "week": 1,
+   "pts": 18.5,
+   "opp": "HOU"
+  },
+  {
+   "week": 2,
+   "pts": 19,
+   "opp": "DET"
+  },
+  {
+   "week": 3,
+   "pts": 2.8,
+   "opp": "LAC"
+  },
+  {
+   "week": 4,
+   "pts": 1.2,
+   "opp": "NE"
+  },
+  {
+   "week": 5,
+   "pts": 3.2,
+   "opp": "LAR"
+  },
+  {
+   "week": 6,
+   "pts": 7.3,
+   "opp": "LV"
+  },
+  {
+   "week": 8,
+   "pts": 16.6,
+   "opp": "BAL"
+  },
+  {
+   "week": 9,
+   "pts": 4.3,
+   "opp": "MIN"
+  },
+  {
+   "week": 10,
+   "pts": 6.8,
+   "opp": "NYJ"
+  },
+  {
+   "week": 12,
+   "pts": 2.3,
+   "opp": "KC"
+  },
+  {
+   "week": 13,
+   "pts": 12.1,
+   "opp": "NE"
+  }
+ ],
+ "EXT-4429805": [
+  {
+   "week": 1,
+   "pts": 0.3,
+   "opp": "HOU"
+  }
+ ],
+ "EXT-4429501": [
+  {
+   "week": 1,
+   "pts": 0.3,
+   "opp": "HOU"
+  },
+  {
+   "week": 4,
+   "pts": 1.2,
+   "opp": "NE"
+  },
+  {
+   "week": 5,
+   "pts": 3.8,
+   "opp": "LAR"
+  },
+  {
+   "week": 6,
+   "pts": 1.4,
+   "opp": "LV"
+  },
+  {
+   "week": 8,
+   "pts": 3,
+   "opp": "BAL"
+  },
+  {
+   "week": 9,
+   "pts": 0.2,
+   "opp": "MIN"
+  },
+  {
+   "week": 10,
    "pts": 0.8,
    "opp": "NYJ"
   },
   {
-   "week": 10,
-   "pts": 2.5,
-   "opp": "ATL"
-  }
- ],
- "EXT-4240472": [
-  {
-   "week": 1,
-   "pts": 1,
-   "opp": "DEN"
-  },
-  {
-   "week": 2,
-   "pts": 0,
-   "opp": "IND"
-  },
-  {
-   "week": 3,
-   "pts": 5.4,
+   "week": 11,
+   "pts": 1.4,
    "opp": "MIA"
   },
   {
-   "week": 4,
-   "pts": 2.7,
-   "opp": "LV"
+   "week": 12,
+   "pts": 0.6,
+   "opp": "KC"
+  }
+ ],
+ "EXT-4373678": [
+  {
+   "week": 1,
+   "pts": 7,
+   "opp": "HOU"
   },
   {
-   "week": 6,
-   "pts": 6.8,
+   "week": 2,
+   "pts": 5.3,
+   "opp": "DET"
+  },
+  {
+   "week": 3,
+   "pts": 1.1,
    "opp": "LAC"
   },
   {
-   "week": 7,
-   "pts": 5.9,
-   "opp": "SEA"
+   "week": 4,
+   "pts": 9.7,
+   "opp": "NE"
+  },
+  {
+   "week": 5,
+   "pts": 9.5,
+   "opp": "LAR"
+  },
+  {
+   "week": 6,
+   "pts": 11.4,
+   "opp": "LV"
   },
   {
    "week": 8,
-   "pts": 8.5,
-   "opp": "DEN"
+   "pts": 8.9,
+   "opp": "BAL"
   },
   {
    "week": 9,
+   "pts": 7.8,
+   "opp": "MIN"
+  },
+  {
+   "week": 10,
+   "pts": 6.5,
+   "opp": "NYJ"
+  },
+  {
+   "week": 11,
+   "pts": 15.8,
+   "opp": "MIA"
+  },
+  {
+   "week": 12,
+   "pts": 4.8,
+   "opp": "KC"
+  },
+  {
+   "week": 13,
+   "pts": 17.5,
+   "opp": "NE"
+  }
+ ],
+ "EXT-4242433": [
+  {
+   "week": 1,
+   "pts": 9.9,
+   "opp": "HOU"
+  },
+  {
+   "week": 2,
+   "pts": 10.8,
+   "opp": "DET"
+  },
+  {
+   "week": 4,
+   "pts": 0.8,
+   "opp": "NE"
+  },
+  {
+   "week": 6,
+   "pts": 4.2,
+   "opp": "LV"
+  },
+  {
+   "week": 8,
+   "pts": 0,
+   "opp": "BAL"
+  }
+ ],
+ "EXT-3915416": [
+  {
+   "week": 1,
+   "pts": 21.5,
+   "opp": "HOU"
+  },
+  {
+   "week": 2,
+   "pts": -0.1,
+   "opp": "DET"
+  },
+  {
+   "week": 3,
+   "pts": 9.7,
+   "opp": "LAC"
+  },
+  {
+   "week": 4,
+   "pts": 2.2,
+   "opp": "NE"
+  },
+  {
+   "week": 8,
+   "pts": 14.6,
+   "opp": "BAL"
+  },
+  {
+   "week": 9,
+   "pts": 5.1,
+   "opp": "MIN"
+  },
+  {
+   "week": 10,
+   "pts": 17.4,
+   "opp": "NYJ"
+  },
+  {
+   "week": 11,
+   "pts": 19.1,
+   "opp": "MIA"
+  },
+  {
+   "week": 12,
+   "pts": 2.5,
+   "opp": "KC"
+  },
+  {
+   "week": 13,
+   "pts": 5.5,
+   "opp": "NE"
+  }
+ ],
+ "EXT-3930086": [
+  {
+   "week": 1,
+   "pts": 1.2,
+   "opp": "HOU"
+  },
+  {
+   "week": 2,
+   "pts": 7.5,
+   "opp": "DET"
+  },
+  {
+   "week": 3,
+   "pts": 1,
+   "opp": "LAC"
+  },
+  {
+   "week": 4,
+   "pts": 2.3,
+   "opp": "NE"
+  },
+  {
+   "week": 5,
+   "pts": 1.1,
+   "opp": "LAR"
+  },
+  {
+   "week": 6,
+   "pts": 0.5,
+   "opp": "LV"
+  },
+  {
+   "week": 8,
+   "pts": 1.1,
+   "opp": "BAL"
+  },
+  {
+   "week": 9,
+   "pts": 5.7,
+   "opp": "MIN"
+  },
+  {
+   "week": 10,
+   "pts": 1.2,
+   "opp": "NYJ"
+  },
+  {
+   "week": 11,
+   "pts": 4.1,
+   "opp": "MIA"
+  },
+  {
+   "week": 12,
+   "pts": 0,
+   "opp": "KC"
+  },
+  {
+   "week": 13,
+   "pts": 2.5,
+   "opp": "NE"
+  }
+ ],
+ "EXT-4635008": [
+  {
+   "week": 1,
+   "pts": 0.6,
+   "opp": "HOU"
+  },
+  {
+   "week": 2,
+   "pts": 9.3,
+   "opp": "DET"
+  },
+  {
+   "week": 3,
+   "pts": 4.2,
+   "opp": "LAC"
+  },
+  {
+   "week": 4,
+   "pts": 23.6,
+   "opp": "NE"
+  },
+  {
+   "week": 5,
+   "pts": 7.2,
+   "opp": "LAR"
+  },
+  {
+   "week": 6,
+   "pts": 13.9,
+   "opp": "LV"
+  },
+  {
+   "week": 8,
+   "pts": 0.9,
+   "opp": "BAL"
+  },
+  {
+   "week": 9,
+   "pts": 3.2,
+   "opp": "MIN"
+  },
+  {
+   "week": 10,
    "pts": 1.6,
    "opp": "NYJ"
   },
   {
-   "week": 10,
-   "pts": 1.1,
-   "opp": "ATL"
-  },
-  {
    "week": 11,
-   "pts": 3.6,
-   "opp": "ARI"
+   "pts": 2.7,
+   "opp": "MIA"
   },
   {
    "week": 12,
-   "pts": 3.8,
-   "opp": "BUF"
+   "pts": 0,
+   "opp": "KC"
   }
  ],
- "EXT-4912218": [
+ "EXT-4036378": [
   {
    "week": 1,
-   "pts": 0,
-   "opp": "DEN"
+   "pts": 23.48,
+   "opp": "MIN"
+  },
+  {
+   "week": 2,
+   "pts": 13.8,
+   "opp": "NYJ"
+  },
+  {
+   "week": 3,
+   "pts": 22.48,
+   "opp": "ATL"
   },
   {
    "week": 4,
-   "pts": 0,
-   "opp": "LV"
+   "pts": 14.08,
+   "opp": "TB"
+  },
+  {
+   "week": 5,
+   "pts": 28.28,
+   "opp": "CHI"
   },
   {
    "week": 6,
-   "pts": 3.7,
-   "opp": "LAC"
+   "pts": 21.24,
+   "opp": "DAL"
   },
   {
    "week": 7,
-   "pts": 2.3,
-   "opp": "SEA"
+   "pts": 17.96,
+   "opp": "DET"
   },
   {
    "week": 8,
-   "pts": 3,
-   "opp": "DEN"
+   "pts": 22.52,
+   "opp": "CAR"
   },
   {
    "week": 9,
+   "pts": 39.18,
+   "opp": "NE"
+  },
+  {
+   "week": 10,
+   "pts": 11.8,
+   "opp": "MIN"
+  },
+  {
+   "week": 12,
+   "pts": 10.62,
+   "opp": "LAR"
+  },
+  {
+   "week": 13,
+   "pts": 27.76,
+   "opp": "NO"
+  }
+ ],
+ "EXT-3149687": [
+  {
+   "week": 1,
+   "pts": 2.9,
+   "opp": "MIN"
+  },
+  {
+   "week": 2,
+   "pts": 3.1,
+   "opp": "NYJ"
+  },
+  {
+   "week": 3,
+   "pts": 0.9,
+   "opp": "ATL"
+  },
+  {
+   "week": 4,
+   "pts": 4,
+   "opp": "TB"
+  },
+  {
+   "week": 10,
+   "pts": 0.8,
+   "opp": "MIN"
+  },
+  {
+   "week": 12,
+   "pts": 4.6,
+   "opp": "LAR"
+  },
+  {
+   "week": 13,
+   "pts": 4.1,
+   "opp": "NO"
+  }
+ ],
+ "EXT-4429023": [
+  {
+   "week": 1,
+   "pts": 3.7,
+   "opp": "MIN"
+  },
+  {
+   "week": 2,
+   "pts": 7.6,
+   "opp": "NYJ"
+  },
+  {
+   "week": 3,
+   "pts": 2.8,
+   "opp": "ATL"
+  },
+  {
+   "week": 4,
+   "pts": 7.4,
+   "opp": "TB"
+  },
+  {
+   "week": 5,
+   "pts": 16.2,
+   "opp": "CHI"
+  },
+  {
+   "week": 6,
+   "pts": 1,
+   "opp": "DAL"
+  },
+  {
+   "week": 7,
+   "pts": 4.5,
+   "opp": "DET"
+  },
+  {
+   "week": 8,
+   "pts": 2.1,
+   "opp": "CAR"
+  },
+  {
+   "week": 10,
+   "pts": 5.4,
+   "opp": "MIN"
+  },
+  {
+   "week": 12,
+   "pts": 2.1,
+   "opp": "LAR"
+  }
+ ],
+ "EXT-4248528": [
+  {
+   "week": 1,
+   "pts": 32.7,
+   "opp": "MIN"
+  },
+  {
+   "week": 2,
+   "pts": 12.1,
+   "opp": "NYJ"
+  },
+  {
+   "week": 3,
+   "pts": 19.1,
+   "opp": "ATL"
+  },
+  {
+   "week": 4,
+   "pts": 6.2,
+   "opp": "TB"
+  },
+  {
+   "week": 5,
+   "pts": 32.3,
+   "opp": "CHI"
+  },
+  {
+   "week": 6,
+   "pts": 7.9,
+   "opp": "DAL"
+  },
+  {
+   "week": 7,
+   "pts": 8.2,
+   "opp": "DET"
+  },
+  {
+   "week": 8,
+   "pts": 16.3,
+   "opp": "CAR"
+  },
+  {
+   "week": 9,
+   "pts": 29.6,
+   "opp": "NE"
+  },
+  {
+   "week": 10,
+   "pts": 5.2,
+   "opp": "MIN"
+  },
+  {
+   "week": 12,
+   "pts": 14.5,
+   "opp": "LAR"
+  },
+  {
+   "week": 13,
+   "pts": 21.3,
+   "opp": "NO"
+  }
+ ],
+ "EXT-4572680": [
+  {
+   "week": 1,
+   "pts": 8,
+   "opp": "MIN"
+  },
+  {
+   "week": 2,
+   "pts": 2.5,
+   "opp": "NYJ"
+  },
+  {
+   "week": 3,
+   "pts": 4.6,
+   "opp": "ATL"
+  },
+  {
+   "week": 4,
+   "pts": 13.5,
+   "opp": "TB"
+  },
+  {
+   "week": 5,
+   "pts": 9.1,
+   "opp": "CHI"
+  },
+  {
+   "week": 6,
+   "pts": 6.2,
+   "opp": "DAL"
+  },
+  {
+   "week": 7,
+   "pts": 12.8,
+   "opp": "DET"
+  },
+  {
+   "week": 8,
+   "pts": 14.3,
+   "opp": "CAR"
+  },
+  {
+   "week": 9,
+   "pts": 1.4,
+   "opp": "NE"
+  },
+  {
+   "week": 10,
+   "pts": 2.4,
+   "opp": "MIN"
+  },
+  {
+   "week": 12,
+   "pts": 1.9,
+   "opp": "LAR"
+  },
+  {
+   "week": 13,
+   "pts": 2.7,
+   "opp": "NO"
+  }
+ ],
+ "EXT-4701936": [
+  {
+   "week": 1,
+   "pts": 12.5,
+   "opp": "MIN"
+  },
+  {
+   "week": 2,
+   "pts": 7.8,
+   "opp": "NYJ"
+  },
+  {
+   "week": 3,
+   "pts": 21.5,
+   "opp": "ATL"
+  },
+  {
+   "week": 4,
+   "pts": 10.2,
+   "opp": "TB"
+  },
+  {
+   "week": 5,
+   "pts": 20.3,
+   "opp": "CHI"
+  },
+  {
+   "week": 6,
+   "pts": 22.4,
+   "opp": "DAL"
+  },
+  {
+   "week": 7,
+   "pts": 6.9,
+   "opp": "DET"
+  },
+  {
+   "week": 8,
+   "pts": 17.4,
+   "opp": "CAR"
+  },
+  {
+   "week": 9,
+   "pts": 30.4,
+   "opp": "NE"
+  },
+  {
+   "week": 10,
+   "pts": 9.5,
+   "opp": "MIN"
+  },
+  {
+   "week": 12,
+   "pts": 4.4,
+   "opp": "LAR"
+  },
+  {
+   "week": 13,
+   "pts": 25.6,
+   "opp": "NO"
+  }
+ ],
+ "EXT-3054212": [
+  {
+   "week": 1,
+   "pts": 6,
+   "opp": "MIN"
+  },
+  {
+   "week": 3,
+   "pts": 2.6,
+   "opp": "ATL"
+  },
+  {
+   "week": 4,
+   "pts": 2.4,
+   "opp": "TB"
+  },
+  {
+   "week": 7,
+   "pts": 1.4,
+   "opp": "DET"
+  }
+ ],
+ "EXT-4362249": [
+  {
+   "week": 1,
+   "pts": 3.5,
+   "opp": "MIN"
+  },
+  {
+   "week": 2,
+   "pts": 0.9,
+   "opp": "NYJ"
+  }
+ ],
+ "EXT-4259305": [
+  {
+   "week": 1,
+   "pts": 1.5,
+   "opp": "MIN"
+  },
+  {
+   "week": 2,
    "pts": 0,
    "opp": "NYJ"
   },
   {
+   "week": 3,
+   "pts": 0,
+   "opp": "ATL"
+  },
+  {
+   "week": 4,
+   "pts": 0,
+   "opp": "TB"
+  },
+  {
+   "week": 5,
+   "pts": 3.5,
+   "opp": "CHI"
+  },
+  {
+   "week": 7,
+   "pts": 0.9,
+   "opp": "DET"
+  },
+  {
+   "week": 12,
+   "pts": 3.3,
+   "opp": "LAR"
+  },
+  {
+   "week": 13,
+   "pts": 8,
+   "opp": "NO"
+  }
+ ],
+ "EXT-4430191": [
+  {
+   "week": 1,
+   "pts": 0,
+   "opp": "MIN"
+  },
+  {
+   "week": 2,
+   "pts": 1.6,
+   "opp": "NYJ"
+  },
+  {
+   "week": 3,
+   "pts": 4.6,
+   "opp": "ATL"
+  },
+  {
+   "week": 4,
+   "pts": 0.3,
+   "opp": "TB"
+  },
+  {
+   "week": 5,
+   "pts": 0.5,
+   "opp": "CHI"
+  },
+  {
+   "week": 13,
+   "pts": 2.2,
+   "opp": "NO"
+  }
+ ],
+ "EXT-2573079": [
+  {
+   "week": 1,
+   "pts": 19.22,
+   "opp": "GB"
+  },
+  {
+   "week": 2,
+   "pts": 6.32,
+   "opp": "CHI"
+  },
+  {
+   "week": 9,
+   "pts": -0.76,
+   "opp": "BUF"
+  },
+  {
+   "week": 11,
+   "pts": 1.16,
+   "opp": "SF"
+  }
+ ],
+ "EXT-3917315": [
+  {
+   "week": 1,
+   "pts": 0.62,
+   "opp": "GB"
+  },
+  {
+   "week": 3,
+   "pts": 11.42,
+   "opp": "TB"
+  },
+  {
+   "week": 4,
+   "pts": 11.48,
+   "opp": "MIA"
+  },
+  {
+   "week": 5,
+   "pts": 18.26,
+   "opp": "NO"
+  },
+  {
+   "week": 7,
+   "pts": 13.9,
+   "opp": "IND"
+  },
+  {
+   "week": 8,
+   "pts": 20.9,
+   "opp": "DET"
+  }
+ ],
+ "EXT-3042519": [
+  {
+   "week": 1,
+   "pts": 10,
+   "opp": "GB"
+  },
+  {
+   "week": 2,
+   "pts": 13.5,
+   "opp": "CHI"
+  },
+  {
+   "week": 3,
+   "pts": 11.7,
+   "opp": "TB"
+  },
+  {
+   "week": 4,
+   "pts": 14.8,
+   "opp": "MIA"
+  },
+  {
+   "week": 5,
+   "pts": 20.2,
+   "opp": "NO"
+  },
+  {
+   "week": 7,
+   "pts": 3.1,
+   "opp": "IND"
+  },
+  {
+   "week": 8,
+   "pts": 5,
+   "opp": "DET"
+  },
+  {
+   "week": 9,
+   "pts": 2.6,
+   "opp": "BUF"
+  },
+  {
    "week": 10,
+   "pts": 12,
+   "opp": "GB"
+  },
+  {
+   "week": 11,
+   "pts": 10.8,
+   "opp": "SF"
+  },
+  {
+   "week": 12,
+   "pts": 12.5,
+   "opp": "ATL"
+  },
+  {
+   "week": 13,
+   "pts": 15.8,
+   "opp": "CAR"
+  }
+ ],
+ "EXT-4262921": [
+  {
+   "week": 1,
+   "pts": 27.2,
+   "opp": "GB"
+  },
+  {
+   "week": 2,
+   "pts": 7,
+   "opp": "CHI"
+  },
+  {
+   "week": 3,
+   "pts": 4.2,
+   "opp": "TB"
+  },
+  {
+   "week": 5,
+   "pts": 15.8,
+   "opp": "NO"
+  },
+  {
+   "week": 7,
+   "pts": 6.4,
+   "opp": "IND"
+  },
+  {
+   "week": 8,
+   "pts": 11.8,
+   "opp": "DET"
+  },
+  {
+   "week": 9,
+   "pts": 7.3,
+   "opp": "BUF"
+  },
+  {
+   "week": 10,
+   "pts": 11.9,
+   "opp": "GB"
+  },
+  {
+   "week": 11,
+   "pts": 10.2,
+   "opp": "SF"
+  },
+  {
+   "week": 12,
    "pts": 11.4,
    "opp": "ATL"
   },
   {
-   "week": 11,
-   "pts": 5.1,
-   "opp": "ARI"
-  },
-  {
-   "week": 12,
-   "pts": 2.4,
-   "opp": "BUF"
+   "week": 13,
+   "pts": 37.4,
+   "opp": "CAR"
   }
  ],
- "EXT-4362921": [
+ "EXT-4360569": [
   {
    "week": 1,
-   "pts": 0,
-   "opp": "DEN"
+   "pts": 11.9,
+   "opp": "GB"
   },
   {
-   "week": 2,
-   "pts": 10.6,
+   "week": 7,
+   "pts": 6.8,
    "opp": "IND"
   },
   {
+   "week": 8,
+   "pts": 2,
+   "opp": "DET"
+  },
+  {
+   "week": 9,
+   "pts": 5.2,
+   "opp": "BUF"
+  },
+  {
+   "week": 10,
+   "pts": 5.9,
+   "opp": "GB"
+  },
+  {
+   "week": 11,
+   "pts": 4.2,
+   "opp": "SF"
+  },
+  {
+   "week": 12,
+   "pts": 13,
+   "opp": "ATL"
+  },
+  {
+   "week": 13,
+   "pts": 11.5,
+   "opp": "CAR"
+  }
+ ],
+ "EXT-4036133": [
+  {
+   "week": 1,
+   "pts": 11.6,
+   "opp": "GB"
+  },
+  {
+   "week": 2,
+   "pts": 4.4,
+   "opp": "CHI"
+  },
+  {
    "week": 3,
-   "pts": 3.2,
-   "opp": "MIA"
+   "pts": 2.1,
+   "opp": "TB"
   },
   {
    "week": 4,
-   "pts": 28.6,
-   "opp": "LV"
+   "pts": 21.4,
+   "opp": "MIA"
+  },
+  {
+   "week": 5,
+   "pts": 1.2,
+   "opp": "NO"
+  },
+  {
+   "week": 7,
+   "pts": 11.5,
+   "opp": "IND"
+  },
+  {
+   "week": 8,
+   "pts": 13.8,
+   "opp": "DET"
+  },
+  {
+   "week": 9,
+   "pts": 5.3,
+   "opp": "BUF"
+  },
+  {
+   "week": 11,
+   "pts": 8.5,
+   "opp": "SF"
+  },
+  {
+   "week": 12,
+   "pts": 15.8,
+   "opp": "ATL"
+  },
+  {
+   "week": 13,
+   "pts": 8.8,
+   "opp": "CAR"
+  }
+ ],
+ "EXT-3921690": [
+  {
+   "week": 1,
+   "pts": 3.2,
+   "opp": "GB"
+  },
+  {
+   "week": 2,
+   "pts": 2.9,
+   "opp": "CHI"
+  }
+ ],
+ "EXT-4240631": [
+  {
+   "week": 1,
+   "pts": 0.6,
+   "opp": "GB"
+  },
+  {
+   "week": 2,
+   "pts": 2.5,
+   "opp": "CHI"
+  },
+  {
+   "week": 3,
+   "pts": 0.2,
+   "opp": "TB"
+  },
+  {
+   "week": 4,
+   "pts": 1.5,
+   "opp": "MIA"
+  },
+  {
+   "week": 5,
+   "pts": 1.6,
+   "opp": "NO"
+  },
+  {
+   "week": 8,
+   "pts": 0.4,
+   "opp": "DET"
+  },
+  {
+   "week": 9,
+   "pts": 0.7,
+   "opp": "BUF"
+  },
+  {
+   "week": 11,
+   "pts": 1.5,
+   "opp": "SF"
+  },
+  {
+   "week": 13,
+   "pts": 1.4,
+   "opp": "CAR"
+  }
+ ],
+ "EXT-4429205": [
+  {
+   "week": 1,
+   "pts": 0,
+   "opp": "GB"
+  },
+  {
+   "week": 2,
+   "pts": 3.1,
+   "opp": "CHI"
+  },
+  {
+   "week": 3,
+   "pts": 17.5,
+   "opp": "TB"
+  },
+  {
+   "week": 4,
+   "pts": 7.1,
+   "opp": "MIA"
+  },
+  {
+   "week": 7,
+   "pts": 3.3,
+   "opp": "IND"
+  },
+  {
+   "week": 8,
+   "pts": 10.1,
+   "opp": "DET"
+  },
+  {
+   "week": 9,
+   "pts": 3.8,
+   "opp": "BUF"
+  },
+  {
+   "week": 13,
+   "pts": 4.1,
+   "opp": "CAR"
+  }
+ ],
+ "EXT-4832846": [
+  {
+   "week": 2,
+   "pts": 0.7,
+   "opp": "CHI"
+  },
+  {
+   "week": 3,
+   "pts": 0.1,
+   "opp": "TB"
+  },
+  {
+   "week": 4,
+   "pts": 1.2,
+   "opp": "MIA"
+  },
+  {
+   "week": 5,
+   "pts": 1.1,
+   "opp": "NO"
+  }
+ ],
+ "EXT-3886598": [
+  {
+   "week": 1,
+   "pts": 0,
+   "opp": "GB"
+  },
+  {
+   "week": 3,
+   "pts": 0.6,
+   "opp": "TB"
+  },
+  {
+   "week": 4,
+   "pts": 1.3,
+   "opp": "MIA"
+  },
+  {
+   "week": 5,
+   "pts": 0,
+   "opp": "NO"
+  },
+  {
+   "week": 7,
+   "pts": 4.4,
+   "opp": "IND"
+  },
+  {
+   "week": 8,
+   "pts": 2.1,
+   "opp": "DET"
+  },
+  {
+   "week": 11,
+   "pts": 3.5,
+   "opp": "SF"
+  },
+  {
+   "week": 12,
+   "pts": 1.5,
+   "opp": "ATL"
+  }
+ ],
+ "EXT-4430656": [
+  {
+   "week": 2,
+   "pts": 0,
+   "opp": "CHI"
+  },
+  {
+   "week": 4,
+   "pts": 1.8,
+   "opp": "MIA"
+  },
+  {
+   "week": 5,
+   "pts": 1.5,
+   "opp": "NO"
+  },
+  {
+   "week": 9,
+   "pts": 1.1,
+   "opp": "BUF"
+  },
+  {
+   "week": 10,
+   "pts": 14.1,
+   "opp": "GB"
+  },
+  {
+   "week": 11,
+   "pts": 3.6,
+   "opp": "SF"
+  },
+  {
+   "week": 12,
+   "pts": 0,
+   "opp": "ATL"
+  }
+ ],
+ "EXT-4037457": [
+  {
+   "week": 2,
+   "pts": 1.6,
+   "opp": "NE"
+  },
+  {
+   "week": 3,
+   "pts": 0,
+   "opp": "CIN"
+  },
+  {
+   "week": 4,
+   "pts": -0.1,
+   "opp": "CLE"
+  },
+  {
+   "week": 10,
+   "pts": 0,
+   "opp": "CIN"
   }
  ],
  "EXT-4685261": [
@@ -4321,94 +4459,11 @@ window.MFFL_HISTORY_EXTENDED = {
    "week": 12,
    "pts": 6.3,
    "opp": "DEN"
-  }
- ],
- "EXT-4037457": [
-  {
-   "week": 2,
-   "pts": 1.6,
-   "opp": "NE"
   },
   {
-   "week": 3,
-   "pts": 0,
-   "opp": "CIN"
-  },
-  {
-   "week": 4,
-   "pts": -0.1,
-   "opp": "CLE"
-  },
-  {
-   "week": 10,
-   "pts": 0,
-   "opp": "CIN"
-  }
- ],
- "EXT-2975863": [
-  {
-   "week": 2,
-   "pts": -0.5,
-   "opp": "ARI"
-  },
-  {
-   "week": 3,
-   "pts": 7.8,
-   "opp": "WSH"
-  },
-  {
-   "week": 5,
-   "pts": 0,
-   "opp": "SF"
-  },
-  {
-   "week": 6,
-   "pts": 0,
-   "opp": "DEN"
-  },
-  {
-   "week": 7,
-   "pts": 2.2,
-   "opp": "KC"
-  },
-  {
-   "week": 9,
-   "pts": 0,
-   "opp": "ARI"
-  }
- ],
- "EXT-4678006": [
-  {
-   "week": 2,
-   "pts": 2.2,
-   "opp": "ARI"
-  },
-  {
-   "week": 5,
-   "pts": 0,
-   "opp": "SF"
-  }
- ],
- "EXT-3116407": [
-  {
-   "week": 2,
-   "pts": 0.3,
-   "opp": "NE"
-  },
-  {
-   "week": 5,
-   "pts": -0.2,
-   "opp": "IND"
-  },
-  {
-   "week": 10,
-   "pts": 0.98,
-   "opp": "CIN"
-  },
-  {
-   "week": 12,
-   "pts": 9.68,
-   "opp": "DEN"
+   "week": 13,
+   "pts": 0.8,
+   "opp": "HOU"
   }
  ],
  "EXT-4035656": [
@@ -4433,114 +4488,374 @@ window.MFFL_HISTORY_EXTENDED = {
    "opp": "CIN"
   }
  ],
- "EXT-4360797": [
+ "EXT-4039505": [
   {
    "week": 2,
-   "pts": 2.4,
-   "opp": "NYG"
-  },
-  {
-   "week": 4,
-   "pts": 1.3,
-   "opp": "PHI"
-  },
-  {
-   "week": 5,
    "pts": 0.9,
-   "opp": "BUF"
-  },
-  {
-   "week": 8,
-   "pts": 6.2,
-   "opp": "LAC"
-  },
-  {
-   "week": 9,
-   "pts": 2.6,
-   "opp": "WSH"
+   "opp": "PIT"
   },
   {
    "week": 10,
-   "pts": 3.6,
-   "opp": "ARI"
+   "pts": 1.1,
+   "opp": "DET"
   }
  ],
- "EXT-4386544": [
+ "EXT-4432710": [
   {
    "week": 2,
-   "pts": 0,
-   "opp": "NYG"
-  },
-  {
-   "week": 10,
-   "pts": 11,
-   "opp": "ARI"
-  },
-  {
-   "week": 12,
-   "pts": 2,
-   "opp": "GB"
-  }
- ],
- "EXT-5082630": [
-  {
-   "week": 2,
-   "pts": 7.6,
-   "opp": "IND"
+   "pts": 13.6,
+   "opp": "PIT"
   },
   {
    "week": 3,
-   "pts": 1.6,
-   "opp": "MIA"
+   "pts": 3.4,
+   "opp": "JAX"
   },
   {
    "week": 4,
-   "pts": 0,
+   "pts": 4.2,
+   "opp": "BUF"
+  },
+  {
+   "week": 5,
+   "pts": 4.3,
    "opp": "LV"
   },
   {
    "week": 6,
-   "pts": 3.4,
-   "opp": "LAC"
+   "pts": 2.5,
+   "opp": "NYJ"
+  },
+  {
+   "week": 7,
+   "pts": 3.3,
+   "opp": "CHI"
+  }
+ ],
+ "EXT-4613202": [
+  {
+   "week": 2,
+   "pts": 1.5,
+   "opp": "PIT"
+  },
+  {
+   "week": 3,
+   "pts": 3.9,
+   "opp": "JAX"
+  },
+  {
+   "week": 4,
+   "pts": 0,
+   "opp": "BUF"
+  },
+  {
+   "week": 5,
+   "pts": 16.6,
+   "opp": "LV"
+  },
+  {
+   "week": 6,
+   "pts": 1.7,
+   "opp": "NYJ"
   },
   {
    "week": 7,
    "pts": 0,
-   "opp": "SEA"
+   "opp": "CHI"
   },
   {
    "week": 8,
-   "pts": 0.9,
-   "opp": "DEN"
+   "pts": 10.8,
+   "opp": "MIA"
   },
   {
    "week": 9,
-   "pts": 2.8,
+   "pts": 0,
+   "opp": "GB"
+  },
+  {
+   "week": 10,
+   "pts": 0,
+   "opp": "DET"
+  },
+  {
+   "week": 12,
+   "pts": 0,
+   "opp": "LAC"
+  },
+  {
+   "week": 13,
+   "pts": 0,
+   "opp": "BUF"
+  }
+ ],
+ "EXT-4695193": [
+  {
+   "week": 2,
+   "pts": 0.3,
+   "opp": "PIT"
+  },
+  {
+   "week": 3,
+   "pts": 1.24,
+   "opp": "JAX"
+  },
+  {
+   "week": 4,
+   "pts": 11.2,
+   "opp": "BUF"
+  },
+  {
+   "week": 5,
+   "pts": 8.4,
+   "opp": "LV"
+  },
+  {
+   "week": 6,
+   "pts": 0,
+   "opp": "NYJ"
+  },
+  {
+   "week": 7,
+   "pts": 2.1,
+   "opp": "CHI"
+  },
+  {
+   "week": 8,
+   "pts": 4.2,
+   "opp": "MIA"
+  },
+  {
+   "week": 9,
+   "pts": 13.4,
+   "opp": "GB"
+  },
+  {
+   "week": 10,
+   "pts": 0,
+   "opp": "DET"
+  }
+ ],
+ "EXT-3116407": [
+  {
+   "week": 2,
+   "pts": 0.3,
+   "opp": "NE"
+  },
+  {
+   "week": 5,
+   "pts": -0.2,
+   "opp": "IND"
+  },
+  {
+   "week": 10,
+   "pts": 0.98,
+   "opp": "CIN"
+  },
+  {
+   "week": 12,
+   "pts": 9.68,
+   "opp": "DEN"
+  },
+  {
+   "week": 13,
+   "pts": 14.64,
+   "opp": "HOU"
+  }
+ ],
+ "EXT-4911851": [
+  {
+   "week": 2,
+   "pts": 0,
+   "opp": "DEN"
+  },
+  {
+   "week": 3,
+   "pts": 1.9,
+   "opp": "NE"
+  },
+  {
+   "week": 5,
+   "pts": 0,
+   "opp": "PHI"
+  },
+  {
+   "week": 6,
+   "pts": 0.1,
+   "opp": "HOU"
+  },
+  {
+   "week": 8,
+   "pts": 0,
+   "opp": "IND"
+  },
+  {
+   "week": 9,
+   "pts": 0,
+   "opp": "BAL"
+  },
+  {
+   "week": 11,
+   "pts": 0.4,
+   "opp": "NYG"
+  },
+  {
+   "week": 12,
+   "pts": 2.1,
+   "opp": "TEN"
+  }
+ ],
+ "EXT-4819231": [
+  {
+   "week": 2,
+   "pts": 3.2,
+   "opp": "NYJ"
+  },
+  {
+   "week": 3,
+   "pts": 2.1,
+   "opp": "ATL"
+  },
+  {
+   "week": 4,
+   "pts": 2.2,
+   "opp": "TB"
+  },
+  {
+   "week": 5,
+   "pts": 2.6,
+   "opp": "CHI"
+  },
+  {
+   "week": 6,
+   "pts": -0.2,
+   "opp": "DAL"
+  },
+  {
+   "week": 9,
+   "pts": 12.8,
+   "opp": "NE"
+  },
+  {
+   "week": 10,
+   "pts": 4.2,
+   "opp": "MIN"
+  },
+  {
+   "week": 12,
+   "pts": 3.7,
+   "opp": "LAR"
+  },
+  {
+   "week": 13,
+   "pts": 1.2,
+   "opp": "NO"
+  }
+ ],
+ "EXT-3915411": [
+  {
+   "week": 3,
+   "pts": 7,
+   "opp": "LAC"
+  },
+  {
+   "week": 4,
+   "pts": 2.2,
+   "opp": "NE"
+  },
+  {
+   "week": 5,
+   "pts": 9.2,
+   "opp": "LAR"
+  },
+  {
+   "week": 6,
+   "pts": 3.7,
+   "opp": "LV"
+  },
+  {
+   "week": 8,
+   "pts": 3.8,
+   "opp": "BAL"
+  },
+  {
+   "week": 9,
+   "pts": 4.7,
+   "opp": "MIN"
+  },
+  {
+   "week": 10,
+   "pts": 0.9,
    "opp": "NYJ"
   },
   {
    "week": 11,
-   "pts": 0,
-   "opp": "ARI"
+   "pts": 9.2,
+   "opp": "MIA"
   },
   {
    "week": 12,
-   "pts": 1,
-   "opp": "BUF"
+   "pts": 2.2,
+   "opp": "KC"
+  },
+  {
+   "week": 13,
+   "pts": 2.2,
+   "opp": "NE"
   }
  ],
- "EXT-4596602": [
+ "EXT-4635009": [
   {
    "week": 3,
-   "pts": 0.9,
-   "opp": "MIA"
+   "pts": 3.7,
+   "opp": "ATL"
+  },
+  {
+   "week": 4,
+   "pts": 0,
+   "opp": "TB"
+  },
+  {
+   "week": 8,
+   "pts": 2.1,
+   "opp": "CAR"
+  },
+  {
+   "week": 10,
+   "pts": 8.7,
+   "opp": "MIN"
+  },
+  {
+   "week": 12,
+   "pts": 0,
+   "opp": "LAR"
+  },
+  {
+   "week": 13,
+   "pts": 0,
+   "opp": "NO"
   }
  ],
- "EXT-4683159": [
+ "EXT-4573699": [
   {
    "week": 3,
    "pts": 0,
-   "opp": "IND"
+   "opp": "LAC"
+  },
+  {
+   "week": 8,
+   "pts": 1.2,
+   "opp": "BAL"
+  },
+  {
+   "week": 9,
+   "pts": 1.3,
+   "opp": "MIN"
+  },
+  {
+   "week": 13,
+   "pts": 0,
+   "opp": "NE"
   }
  ],
  "EXT-4428119": [
@@ -4558,18 +4873,11 @@ window.MFFL_HISTORY_EXTENDED = {
    "week": 10,
    "pts": 5,
    "opp": "CIN"
-  }
- ],
- "EXT-4362504": [
-  {
-   "week": 4,
-   "pts": 1.8,
-   "opp": "DAL"
   },
   {
-   "week": 6,
-   "pts": 0.4,
-   "opp": "JAX"
+   "week": 13,
+   "pts": 0.3,
+   "opp": "HOU"
   }
  ],
  "EXT-2975674": [
@@ -4582,177 +4890,312 @@ window.MFFL_HISTORY_EXTENDED = {
    "week": 10,
    "pts": 0,
    "opp": "CIN"
+  },
+  {
+   "week": 13,
+   "pts": 1,
+   "opp": "HOU"
   }
  ],
- "EXT-4429676": [
+ "EXT-4240391": [
   {
    "week": 3,
-   "pts": 2.2,
-   "opp": "BAL"
-  },
-  {
-   "week": 4,
-   "pts": 1.2,
-   "opp": "HOU"
-  },
-  {
-   "week": 6,
    "pts": 1.4,
+   "opp": "JAX"
+  },
+  {
+   "week": 9,
+   "pts": 0.84,
    "opp": "GB"
   },
   {
-   "week": 7,
-   "pts": 3.8,
-   "opp": "PHI"
+   "week": 10,
+   "pts": 8.14,
+   "opp": "DET"
   },
   {
-   "week": 8,
-   "pts": 4.3,
-   "opp": "ARI"
+   "week": 12,
+   "pts": 15.72,
+   "opp": "LAC"
   },
   {
-   "week": 9,
-   "pts": 7.7,
-   "opp": "IND"
+   "week": 13,
+   "pts": 21.7,
+   "opp": "BUF"
   }
  ],
- "EXT-4597703": [
+ "EXT-4360637": [
+  {
+   "week": 5,
+   "pts": 3.7,
+   "opp": "NO"
+  },
+  {
+   "week": 11,
+   "pts": 1.3,
+   "opp": "SF"
+  }
+ ],
+ "EXT-4708049": [
+  {
+   "week": 4,
+   "pts": 0.9,
+   "opp": "MIA"
+  },
+  {
+   "week": 5,
+   "pts": 5.8,
+   "opp": "NO"
+  },
+  {
+   "week": 7,
+   "pts": 2.2,
+   "opp": "IND"
+  },
+  {
+   "week": 10,
+   "pts": 11.1,
+   "opp": "GB"
+  },
+  {
+   "week": 11,
+   "pts": 1,
+   "opp": "SF"
+  },
+  {
+   "week": 13,
+   "pts": 0.5,
+   "opp": "CAR"
+  }
+ ],
+ "EXT-4565185": [
   {
    "week": 3,
-   "pts": 6.3,
-   "opp": "WSH"
+   "pts": 0,
+   "opp": "TB"
   },
   {
    "week": 4,
-   "pts": 7.1,
-   "opp": "LAC"
+   "pts": 1.9,
+   "opp": "MIA"
   },
   {
-   "week": 6,
-   "pts": 1.8,
-   "opp": "DEN"
+   "week": 5,
+   "pts": 3.7,
+   "opp": "NO"
   },
   {
    "week": 7,
    "pts": 0,
-   "opp": "KC"
-  },
-  {
-   "week": 8,
-   "pts": 6.1,
-   "opp": "CHI"
-  },
-  {
-   "week": 9,
-   "pts": 3.2,
-   "opp": "ARI"
-  }
- ],
- "EXT-4035693": [
-  {
-   "week": 6,
-   "pts": 2.4,
-   "opp": "DEN"
-  },
-  {
-   "week": 7,
-   "pts": 0.8,
-   "opp": "KC"
-  }
- ],
- "EXT-4429939": [
-  {
-   "week": 6,
-   "pts": 11.5,
-   "opp": "JAX"
-  }
- ],
- "EXT-4432708": [
-  {
-   "week": 6,
-   "pts": 4.9,
-   "opp": "JAX"
-  },
-  {
-   "week": 7,
-   "pts": 7.1,
-   "opp": "NYG"
-  },
-  {
-   "week": 9,
-   "pts": 3,
-   "opp": "LAC"
-  },
-  {
-   "week": 12,
-   "pts": 14.3,
-   "opp": "BAL"
-  }
- ],
- "EXT-5093923": [
-  {
-   "week": 6,
-   "pts": 1.8,
-   "opp": "LAC"
-  },
-  {
-   "week": 7,
-   "pts": 0.8,
-   "opp": "SEA"
-  },
-  {
-   "week": 10,
-   "pts": 10.8,
-   "opp": "ATL"
-  },
-  {
-   "week": 11,
-   "pts": 0,
-   "opp": "ARI"
-  }
- ],
- "EXT-4366031": [
-  {
-   "week": 7,
-   "pts": 5,
-   "opp": "NYG"
-  },
-  {
-   "week": 9,
-   "pts": 21.5,
-   "opp": "LAC"
-  },
-  {
-   "week": 10,
-   "pts": 3.6,
-   "opp": "CLE"
-  },
-  {
-   "week": 11,
-   "pts": 4.2,
    "opp": "IND"
   },
   {
+   "week": 10,
+   "pts": 4.8,
+   "opp": "GB"
+  },
+  {
+   "week": 11,
+   "pts": 7.2,
+   "opp": "SF"
+  },
+  {
    "week": 12,
-   "pts": 8.4,
-   "opp": "BAL"
+   "pts": 1.1,
+   "opp": "ATL"
+  },
+  {
+   "week": 13,
+   "pts": 7,
+   "opp": "CAR"
   }
  ],
- "EXT-4372716": [
+ "EXT-4431346": [
+  {
+   "week": 4,
+   "pts": 3.9,
+   "opp": "TB"
+  },
+  {
+   "week": 7,
+   "pts": 0,
+   "opp": "DET"
+  },
+  {
+   "week": 10,
+   "pts": -1,
+   "opp": "MIN"
+  }
+ ],
+ "EXT-4249836": [
+  {
+   "week": 5,
+   "pts": 3.3,
+   "opp": "CHI"
+  },
   {
    "week": 6,
-   "pts": -2,
-   "opp": "LAC"
+   "pts": 9.2,
+   "opp": "DAL"
   },
   {
    "week": 8,
+   "pts": 0.2,
+   "opp": "CAR"
+  },
+  {
+   "week": 9,
+   "pts": 4.3,
+   "opp": "NE"
+  }
+ ],
+ "EXT-4433959": [
+  {
+   "week": 5,
+   "pts": 1.5,
+   "opp": "NO"
+  },
+  {
+   "week": 8,
+   "pts": 2.9,
+   "opp": "DET"
+  },
+  {
+   "week": 9,
    "pts": 0,
-   "opp": "DEN"
+   "opp": "BUF"
+  },
+  {
+   "week": 10,
+   "pts": 1.2,
+   "opp": "GB"
   },
   {
    "week": 12,
-   "pts": 0.7,
+   "pts": 1.7,
+   "opp": "ATL"
+  }
+ ],
+ "EXT-14163": [
+  {
+   "week": 5,
+   "pts": -0.2,
+   "opp": "CHI"
+  },
+  {
+   "week": 10,
+   "pts": 0.12,
+   "opp": "MIN"
+  }
+ ],
+ "EXT-4431487": [
+  {
+   "week": 6,
+   "pts": 6.1,
+   "opp": "DAL"
+  },
+  {
+   "week": 7,
+   "pts": 6.6,
+   "opp": "DET"
+  },
+  {
+   "week": 8,
+   "pts": 2.8,
+   "opp": "CAR"
+  },
+  {
+   "week": 9,
+   "pts": 11.3,
+   "opp": "NE"
+  },
+  {
+   "week": 10,
+   "pts": 3.7,
+   "opp": "MIN"
+  },
+  {
+   "week": 12,
+   "pts": 2.6,
+   "opp": "LAR"
+  },
+  {
+   "week": 13,
+   "pts": 2.6,
+   "opp": "NO"
+  }
+ ],
+ "EXT-4683153": [
+  {
+   "week": 5,
+   "pts": 0,
+   "opp": "LAR"
+  },
+  {
+   "week": 6,
+   "pts": 0,
+   "opp": "LV"
+  },
+  {
+   "week": 13,
+   "pts": 0,
+   "opp": "NE"
+  }
+ ],
+ "EXT-4878695": [
+  {
+   "week": 7,
+   "pts": 0,
+   "opp": "IND"
+  },
+  {
+   "week": 10,
+   "pts": 0,
+   "opp": "GB"
+  }
+ ],
+ "EXT-4047365": [
+  {
+   "week": 7,
+   "pts": 17.6,
+   "opp": "DET"
+  },
+  {
+   "week": 8,
+   "pts": 20.2,
+   "opp": "CAR"
+  },
+  {
+   "week": 9,
+   "pts": 0.5,
+   "opp": "NE"
+  },
+  {
+   "week": 13,
+   "pts": 9.2,
+   "opp": "NO"
+  }
+ ],
+ "EXT-3115293": [
+  {
+   "week": 8,
+   "pts": -0.2,
    "opp": "BAL"
+  },
+  {
+   "week": 9,
+   "pts": -0.2,
+   "opp": "MIN"
+  },
+  {
+   "week": 10,
+   "pts": -0.2,
+   "opp": "NYJ"
+  },
+  {
+   "week": 11,
+   "pts": -0.1,
+   "opp": "MIA"
   }
  ],
  "EXT-4240577": [
@@ -4767,45 +5210,11 @@ window.MFFL_HISTORY_EXTENDED = {
    "opp": "CIN"
   }
  ],
- "EXT-4361988": [
+ "EXT-4578436": [
   {
    "week": 8,
-   "pts": 0,
-   "opp": "ARI"
-  },
-  {
-   "week": 11,
-   "pts": 5,
-   "opp": "TEN"
-  }
- ],
- "EXT-3118892": [
-  {
-   "week": 7,
-   "pts": 1.2,
-   "opp": "SEA"
-  }
- ],
- "EXT-4426385": [
-  {
-   "week": 8,
-   "pts": 4.4,
-   "opp": "CHI"
-  },
-  {
-   "week": 9,
-   "pts": 9.1,
-   "opp": "ARI"
-  },
-  {
-   "week": 10,
-   "pts": 9.4,
-   "opp": "LV"
-  },
-  {
-   "week": 12,
-   "pts": 8.5,
-   "opp": "SF"
+   "pts": -2,
+   "opp": "CAR"
   }
  ],
  "EXT-4035198": [
@@ -4815,6 +5224,13 @@ window.MFFL_HISTORY_EXTENDED = {
    "opp": "CLE"
   }
  ],
+ "EXT-4889929": [
+  {
+   "week": 8,
+   "pts": 0.32,
+   "opp": "IND"
+  }
+ ],
  "EXT-4693370": [
   {
    "week": 8,
@@ -4822,102 +5238,50 @@ window.MFFL_HISTORY_EXTENDED = {
    "opp": "CLE"
   }
  ],
- "EXT-4685489": [
+ "EXT-4917427": [
   {
-   "week": 9,
-   "pts": 1.9,
-   "opp": "NYJ"
-  },
-  {
-   "week": 11,
-   "pts": 1.2,
-   "opp": "ARI"
-  }
- ],
- "EXT-4685409": [
-  {
-   "week": 9,
-   "pts": 0,
+   "week": 8,
+   "pts": 1.3,
    "opp": "IND"
-  }
- ],
- "EXT-4242546": [
-  {
-   "week": 9,
-   "pts": 0.08,
-   "opp": "LAC"
-  }
- ],
- "EXT-4362887": [
-  {
-   "week": 9,
-   "pts": -2.1,
-   "opp": "NYJ"
   },
+  {
+   "week": 9,
+   "pts": 2.5,
+   "opp": "BAL"
+  },
+  {
+   "week": 10,
+   "pts": 1.3,
+   "opp": "TEN"
+  },
+  {
+   "week": 13,
+   "pts": 2.8,
+   "opp": "CHI"
+  }
+ ],
+ "EXT-4688552": [
+  {
+   "week": 9,
+   "pts": 9,
+   "opp": "MIN"
+  },
+  {
+   "week": 11,
+   "pts": 3.5,
+   "opp": "MIA"
+  }
+ ],
+ "EXT-4037235": [
   {
    "week": 10,
    "pts": 0,
-   "opp": "ATL"
+   "opp": "NYJ"
   },
   {
-   "week": 11,
-   "pts": -0.2,
-   "opp": "ARI"
-  }
- ],
- "EXT-4605841": [
-  {
-   "week": 10,
-   "pts": 0.6,
-   "opp": "ATL"
-  },
-  {
-   "week": 11,
-   "pts": 0.3,
-   "opp": "ARI"
-  }
- ],
- "EXT-4688813": [
-  {
-   "week": 10,
-   "pts": 13.3,
-   "opp": "ATL"
-  },
-  {
-   "week": 11,
-   "pts": 7.9,
-   "opp": "ARI"
-  },
-  {
-   "week": 12,
-   "pts": 1.8,
-   "opp": "BUF"
-  }
- ],
- "EXT-2983509": [
-  {
-   "week": 9,
-   "pts": 0.8,
-   "opp": "LAC"
-  },
-  {
-   "week": 10,
-   "pts": 2,
-   "opp": "CLE"
-  }
- ],
- "EXT-4605951": [
-  {
-   "week": 10,
-   "pts": 2.7,
-   "opp": "ARI"
-  }
- ],
- "EXT-4429202": [
-  {
-   "week": 10,
-   "pts": 1.5,
-   "opp": "SF"
+   "week": 13,
+   "pts": 0.7,
+   "opp": "NE"
   }
  ],
  "EXT-4694237": [
@@ -4925,201 +5289,319 @@ window.MFFL_HISTORY_EXTENDED = {
    "week": 11,
    "pts": 15.1,
    "opp": "PHI"
+  },
+  {
+   "week": 13,
+   "pts": 6.6,
+   "opp": "HOU"
   }
  ],
- "EXT-4808759": [
+ "EXT-5085024": [
+  {
+   "week": 12,
+   "pts": 1.6,
+   "opp": "TEN"
+  },
+  {
+   "week": 13,
+   "pts": 0,
+   "opp": "CHI"
+  }
+ ],
+ "EXT-4431465": [
+  {
+   "week": 12,
+   "pts": -0.3,
+   "opp": "LAC"
+  }
+ ],
+ "EXT-14880": [
   {
    "week": 10,
-   "pts": 0,
+   "pts": 16.38,
+   "opp": "GB"
+  },
+  {
+   "week": 11,
+   "pts": 8.4,
    "opp": "SF"
   },
   {
    "week": 12,
-   "pts": 2.4,
-   "opp": "PHI"
-  }
- ],
- "EXT-4372519": [
-  {
-   "week": 11,
-   "pts": 4.2,
-   "opp": "TEN"
+   "pts": 10.24,
+   "opp": "ATL"
   },
   {
-   "week": 12,
-   "pts": 2.1,
-   "opp": "PHI"
+   "week": 13,
+   "pts": 25.68,
+   "opp": "CAR"
   }
  ],
- "EXT-DEF-KC": [
+ "EXT-4241476": [
+  {
+   "week": 11,
+   "pts": 0,
+   "opp": "MIA"
+  },
+  {
+   "week": 13,
+   "pts": 1.5,
+   "opp": "NE"
+  }
+ ],
+ "EXT-4573398": [
+  {
+   "week": 9,
+   "pts": 2.32,
+   "opp": "BUF"
+  }
+ ],
+ "EXT-DEF-MIN": [
   {
    "week": 1,
-   "pts": 12,
-   "opp": "DEN"
+   "pts": 8,
+   "opp": "GB"
   },
   {
    "week": 2,
-   "pts": 1,
-   "opp": "IND"
+   "pts": 17,
+   "opp": "CHI"
   },
   {
    "week": 3,
+   "pts": 17,
+   "opp": "TB"
+  },
+  {
+   "week": 4,
    "pts": 8,
    "opp": "MIA"
   },
   {
-   "week": 4,
-   "pts": 4,
-   "opp": "LV"
-  },
-  {
-   "week": 6,
-   "pts": 15,
-   "opp": "LAC"
+   "week": 5,
+   "pts": 11,
+   "opp": "NO"
   },
   {
    "week": 7,
-   "pts": 3,
-   "opp": "SEA"
+   "pts": 10,
+   "opp": "IND"
   },
   {
    "week": 8,
-   "pts": 0,
-   "opp": "DEN"
+   "pts": 7,
+   "opp": "DET"
   },
   {
    "week": 9,
-   "pts": 11,
-   "opp": "NYJ"
+   "pts": 6,
+   "opp": "BUF"
   },
   {
    "week": 10,
-   "pts": 11,
-   "opp": "ATL"
+   "pts": 20,
+   "opp": "GB"
   },
   {
    "week": 11,
-   "pts": 7,
-   "opp": "ARI"
-  },
-  {
-   "week": 12,
-   "pts": 10,
-   "opp": "BUF"
-  }
- ],
- "EXT-DEF-LAR": [
-  {
-   "week": 1,
-   "pts": 2,
+   "pts": 0,
    "opp": "SF"
   },
   {
+   "week": 12,
+   "pts": 18,
+   "opp": "ATL"
+  },
+  {
+   "week": 13,
+   "pts": 4,
+   "opp": "CAR"
+  }
+ ],
+ "EXT-DEF-NE": [
+  {
+   "week": 1,
+   "pts": 6,
+   "opp": "SEA"
+  },
+  {
    "week": 2,
-   "pts": 11,
-   "opp": "NYG"
+   "pts": 21,
+   "opp": "PIT"
   },
   {
    "week": 3,
-   "pts": 3,
-   "opp": "DEN"
+   "pts": -1,
+   "opp": "JAX"
   },
   {
    "week": 4,
    "pts": 5,
-   "opp": "PHI"
-  },
-  {
-   "week": 5,
-   "pts": 1,
    "opp": "BUF"
   },
   {
+   "week": 5,
+   "pts": 6,
+   "opp": "LV"
+  },
+  {
    "week": 6,
-   "pts": 3,
-   "opp": "ARI"
+   "pts": 6,
+   "opp": "NYJ"
   },
   {
    "week": 7,
    "pts": 2,
-   "opp": "LV"
+   "opp": "CHI"
   },
   {
    "week": 8,
-   "pts": 10,
-   "opp": "LAC"
+   "pts": 8,
+   "opp": "MIA"
   },
   {
    "week": 9,
-   "pts": 12,
-   "opp": "WSH"
+   "pts": -1,
+   "opp": "GB"
   },
   {
    "week": 10,
-   "pts": 16,
-   "opp": "ARI"
+   "pts": 2,
+   "opp": "DET"
   },
   {
    "week": 12,
-   "pts": 11,
-   "opp": "GB"
+   "pts": 12,
+   "opp": "LAC"
+  },
+  {
+   "week": 13,
+   "pts": 2,
+   "opp": "BUF"
   }
  ],
- "EXT-DEF-HOU": [
+ "EXT-DEF-BUF": [
   {
    "week": 1,
-   "pts": -2,
-   "opp": "BUF"
+   "pts": 6,
+   "opp": "HOU"
   },
   {
    "week": 2,
-   "pts": 6,
-   "opp": "CIN"
+   "pts": 3,
+   "opp": "DET"
   },
   {
    "week": 3,
-   "pts": 11,
-   "opp": "IND"
+   "pts": 5,
+   "opp": "LAC"
   },
   {
    "week": 4,
    "pts": 4,
-   "opp": "DAL"
+   "opp": "NE"
   },
   {
    "week": 5,
-   "pts": 15,
-   "opp": "TEN"
+   "pts": 2,
+   "opp": "LAR"
   },
   {
    "week": 6,
    "pts": 1,
-   "opp": "JAX"
+   "opp": "LV"
+  },
+  {
+   "week": 8,
+   "pts": 14,
+   "opp": "BAL"
+  },
+  {
+   "week": 9,
+   "pts": 15,
+   "opp": "MIN"
+  },
+  {
+   "week": 10,
+   "pts": 12,
+   "opp": "NYJ"
+  },
+  {
+   "week": 11,
+   "pts": 8,
+   "opp": "MIA"
+  },
+  {
+   "week": 12,
+   "pts": 5,
+   "opp": "KC"
+  },
+  {
+   "week": 13,
+   "pts": 6,
+   "opp": "NE"
+  }
+ ],
+ "EXT-DEF-GB": [
+  {
+   "week": 1,
+   "pts": 1,
+   "opp": "MIN"
+  },
+  {
+   "week": 2,
+   "pts": 5,
+   "opp": "NYJ"
+  },
+  {
+   "week": 3,
+   "pts": -2,
+   "opp": "ATL"
+  },
+  {
+   "week": 4,
+   "pts": 8,
+   "opp": "TB"
+  },
+  {
+   "week": 5,
+   "pts": 18,
+   "opp": "CHI"
+  },
+  {
+   "week": 6,
+   "pts": 9,
+   "opp": "DAL"
   },
   {
    "week": 7,
-   "pts": 3,
-   "opp": "NYG"
+   "pts": 6,
+   "opp": "DET"
+  },
+  {
+   "week": 8,
+   "pts": 11,
+   "opp": "CAR"
   },
   {
    "week": 9,
    "pts": 12,
-   "opp": "LAC"
+   "opp": "NE"
   },
   {
    "week": 10,
-   "pts": 6,
-   "opp": "CLE"
-  },
-  {
-   "week": 11,
-   "pts": 15,
-   "opp": "IND"
+   "pts": 4,
+   "opp": "MIN"
   },
   {
    "week": 12,
-   "pts": 2,
-   "opp": "BAL"
+   "pts": 3,
+   "opp": "LAR"
+  },
+  {
+   "week": 13,
+   "pts": 11,
+   "opp": "NO"
   }
  ],
  "EXT-DEF-PIT": [
@@ -5177,125 +5659,73 @@ window.MFFL_HISTORY_EXTENDED = {
    "week": 12,
    "pts": 28,
    "opp": "DEN"
-  }
- ],
- "EXT-DEF-DAL": [
-  {
-   "week": 1,
-   "pts": 3,
-   "opp": "NYG"
   },
   {
-   "week": 2,
-   "pts": 3,
-   "opp": "WSH"
-  },
-  {
-   "week": 3,
-   "pts": -1,
-   "opp": "BAL"
-  },
-  {
-   "week": 4,
-   "pts": 1,
+   "week": 13,
+   "pts": 7,
    "opp": "HOU"
-  },
-  {
-   "week": 5,
-   "pts": 1,
-   "opp": "TB"
-  },
-  {
-   "week": 6,
-   "pts": 5,
-   "opp": "GB"
-  },
-  {
-   "week": 7,
-   "pts": 4,
-   "opp": "PHI"
-  },
-  {
-   "week": 8,
-   "pts": 14,
-   "opp": "ARI"
-  },
-  {
-   "week": 9,
-   "pts": 6,
-   "opp": "IND"
-  },
-  {
-   "week": 10,
-   "pts": 1,
-   "opp": "SF"
-  },
-  {
-   "week": 11,
-   "pts": 6,
-   "opp": "TEN"
-  },
-  {
-   "week": 12,
-   "pts": 5,
-   "opp": "PHI"
   }
  ],
- "EXT-DEF-SEA": [
+ "EXT-DEF-JAX": [
   {
    "week": 1,
    "pts": 13,
-   "opp": "NE"
+   "opp": "CLE"
   },
   {
    "week": 2,
-   "pts": 8,
-   "opp": "ARI"
-  },
-  {
-   "week": 3,
-   "pts": 8,
-   "opp": "WSH"
-  },
-  {
-   "week": 4,
-   "pts": 12,
-   "opp": "LAC"
-  },
-  {
-   "week": 5,
-   "pts": 9,
-   "opp": "SF"
-  },
-  {
-   "week": 6,
    "pts": 3,
    "opp": "DEN"
   },
   {
-   "week": 7,
-   "pts": 10,
-   "opp": "KC"
+   "week": 3,
+   "pts": 16,
+   "opp": "NE"
+  },
+  {
+   "week": 4,
+   "pts": 7,
+   "opp": "CIN"
+  },
+  {
+   "week": 5,
+   "pts": 2,
+   "opp": "PHI"
+  },
+  {
+   "week": 6,
+   "pts": 1,
+   "opp": "HOU"
   },
   {
    "week": 8,
-   "pts": 2,
-   "opp": "CHI"
+   "pts": 20,
+   "opp": "IND"
   },
   {
    "week": 9,
-   "pts": 10,
-   "opp": "ARI"
+   "pts": 11,
+   "opp": "BAL"
   },
   {
    "week": 10,
-   "pts": 10,
-   "opp": "LV"
+   "pts": 3,
+   "opp": "TEN"
+  },
+  {
+   "week": 11,
+   "pts": 3,
+   "opp": "NYG"
   },
   {
    "week": 12,
    "pts": 4,
-   "opp": "SF"
+   "opp": "TEN"
+  },
+  {
+   "week": 13,
+   "pts": 1,
+   "opp": "CHI"
   }
  ]
 };

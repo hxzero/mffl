@@ -760,7 +760,7 @@ html.ios-standalone.standings #standings-view { padding-top: calc(15.56px + max(
    and the name's position are identical whether the indicators show
    or not. Colors follow the Scores delta chip: green gained, the
    dropped-week red lost, muted for an exact 0.00. */
-.standing-row .standings-sub { font-family: var(--font-display); font-weight: var(--fw-semibold); font-synthesis: none; font-size: 12px; line-height: 1.25; min-height: 15px; white-space: nowrap; color: #9d9ea6; }
+.standing-row .standings-sub { font-family: var(--font-display); font-weight: var(--fw-semibold); font-synthesis: none; font-size: 13px; line-height: 1.25; min-height: 15px; white-space: nowrap; color: #9d9ea6; }
 .standing-row .standings-sub.is-pos { color: var(--live-green); }
 .standing-row .standings-sub.is-neg { color: #d92d20; }
 .standing-row .standings-sub.is-zero { color: #9d9ea6; }
